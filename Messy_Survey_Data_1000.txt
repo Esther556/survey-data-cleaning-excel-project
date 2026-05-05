@@ -1,0 +1,1000 @@
+1   Blessing O.   M   24yrs   NG   blessingo.@gmail.com   average   good job   2024.12.25
+2   Joy Eze   male   24yrs   Naija   joyeze@gmail.com   Very good!!   good job   30-01-25
+3   Mary Ann   male   28years   NIGERIA   maryann@gmail.com   Exellent   could be better   04-04-25
+4   Chika John   M   twenty six   NIGERIA   chikajohn@gmail.com   Excellent   vry good   08-11-24
+5   Tunde Ade   Male    30    NG   tundeade@gmail.com   Excellent   vry good   2025/03/31
+6   David Uche   FEMALE       Nig.   daviduche@gmail.com   G00d   excellent quality   2025.08.22
+7   Tunde Ade   Fmale   24yrs   NIGERIA   tundeade@gmail.com   nice   okay but slow reply   09/09/24
+8   Blessing O.   FEMALE   22yrs   NG   blessingo.@gmail.com   ok   could be better   02/28/25
+9       male   22yrs   NG   @gmail.com   nice   nice one   2024/05/11
+10   Chika John   F   22yrs   Nigeria   chikajohn@gmail.com   Excellent   great   04/30/24
+11   Amaka Obi   Male    30    NG   amakaobi@gmail.com   ok   amazing experience   05/31/25
+12   Joy Eze   FEMALE   31   Nig.   joyeze@gmail.com   nice   too slow service   2024.05.17
+13   Mary Ann   M   31   Nigeria   maryann@gmail.com   Exellent   amazing experience   05/12/24
+14   Joy Eze   M    30    Nig.   joyeze@gmail.com   Very good!!   vry good   2025.02.24
+15   Blessing O.   F   28years   NG   blessingo.@gmail.com   average   good job   2025/01/04
+16   Chika John   Fmale   twenty six   NG   chikajohn@gmail.com   average   too slow service   23-09-25
+17   Tunde Ade   Fmale   28years   Nigeria   invalid@   Excellent   too slow service   24-11-24
+18   Tunde Ade   F       Nigeria   tundeade@gmail.com   Excellent   could be better   25-07-24
+19   Daniel Obi   M   22yrs   Naija   invalid@   Excellent   excellent quality   2024/01/29
+20   Daniel Obi   male   28years   Nig.   danielobi@gmail.com   nice   good job   2024.02.04
+21   Amaka Obi   male   twenty six   Naija   amakaobi@gmail.com   average   too slow service   07/03/24
+22   Chika John   Fmale   25   NG   chikajohn@gmail.com   good   nice one   2024.08.28
+23   Mary Ann   Fmale   22yrs   NIGERIA   maryann@gmail.com   ok   i love ur product but delivery delay   2024.01.01
+24   Chika John   Male   25   Nig.   chikajohn@gmail.com   G00d   vry good   06-01-24
+25   Tunde Ade   Fmale   31   Nig.   tundeade@gmail.com   average   great   10/04/24
+26       F   25   NG   @gmail.com   G00d   could be better   2025.07.25
+27   Mary Ann   M   22yrs   NIGERIA   maryann@gmail.com   ok   excellent quality   2024.03.12
+28       Male   22yrs   Nigeria   @gmail.com   Excellent   i love ur product but delivery delay   05/31/24
+29   Amaka Obi   Fmale   28years   Nigeria   invalid@   average   too slow service   07/18/25
+30   Chioma Okafor   Male   twenty six   NG   chiomaokafor@gmail.com   ok   could be better   2025.07.07
+31   Daniel Obi   FEMALE    30    NG   danielobi@gmail.com   Exellent   too slow service   03/21/25
+32   Mary Ann   Male   22yrs   Nigeria   maryann@gmail.com   ok   excellent quality   2024.02.06
+33   Amaka Obi   FEMALE   31   Nig.   amakaobi@gmail.com   G00d   okay but slow reply   2025.02.28
+34   David Uche   Fmale    30    Nig.   daviduche@gmail.com   average   good job   12/24/24
+35   Daniel Obi   F   24yrs   Nig.   invalid@   Exellent   excellent quality   02/12/25
+36   Tunde Ade   Male   31   NG   tundeade@gmail.com   Exellent   good job   11-05-24
+37   Chioma Okafor   Fmale   twenty six   NIGERIA   chiomaokafor@gmail.com   Exellent   amazing experience   2024/11/25
+38   Chika John   M   25   Naija   chikajohn@gmail.com   G00d   amazing experience   2024/02/02
+39   Amaka Obi   F   twenty six   Naija   amakaobi@gmail.com   good   great   2025.08.11
+40   Mary Ann   M   22yrs   Nig.   maryann@gmail.com   Exellent   vry good   2025.01.16
+41   Joy Eze   M   31   Nig.   joyeze@gmail.com   average   too slow service   02-03-24
+42   Tunde Ade   M   22yrs   Naija   tundeade@gmail.com   Very good!!   good job   2024/02/04
+43   Mikel O.   F   22yrs   NIGERIA   mikelo.@gmail.com   good   i love ur product but delivery delay   11-03-25
+44   Blessing O.   FEMALE       NIGERIA   blessingo.@gmail.com   Very good!!   i love ur product but delivery delay   2024.04.23
+45   Chika John   FEMALE   24yrs   Naija   chikajohn@gmail.com   Excellent   too slow service   2025.04.30
+46   Amaka Obi   male       Nig.   amakaobi@gmail.com   Very good!!   great   2024/06/16
+47   Joy Eze   FEMALE   28years   Nigeria   joyeze@gmail.com   nice   could be better   29-04-24
+48   Chika John   M   25   NG   invalid@   good   excellent quality   2025/10/17
+49   Mikel O.   F   22yrs   NG   mikelo.@gmail.com   Very good!!   i love ur product but delivery delay   09/16/24
+50       FEMALE   twenty six   Nig.   @gmail.com   ok   could be better   30-10-25
+51   Blessing O.   male   31   Naija   blessingo.@gmail.com   ok   amazing experience   26-07-24
+52   Joy Eze   Fmale   24yrs   Nigeria   joyeze@gmail.com   Excellent   too slow service   2025/06/21
+53   Amaka Obi   FEMALE       Naija   amakaobi@gmail.com   ok   could be better   2024/05/19
+54   Chika John   M       NG   chikajohn@gmail.com   Very good!!   vry good   2025/02/04
+55   Mary Ann   Fmale   31   NG   maryann@gmail.com   G00d   could be better   2025.04.05
+56   Mikel O.   M   31   NG   mikelo.@gmail.com   G00d   could be better   2025.01.30
+57   Chika John   F   31   Nigeria   chikajohn@gmail.com   nice   vry good   2025/04/02
+58   Joy Eze   Male    30    Naija   joyeze@gmail.com   good   okay but slow reply   03/07/25
+59   Mikel O.   male   22yrs   NG   mikelo.@gmail.com   good   vry good   2024/10/30
+60   Chioma Okafor   F       NIGERIA   chiomaokafor@gmail.com   ok   i love ur product but delivery delay   2024.03.09
+61   Blessing O.   FEMALE   24yrs   NG   blessingo.@gmail.com   ok   nice one   2024/09/26
+62   Mary Ann   Fmale    30    Naija   maryann@gmail.com   Excellent   okay but slow reply   17-01-24
+63   Amaka Obi   Fmale   24yrs   Nigeria   amakaobi@gmail.com   average   i love ur product but delivery delay   07/18/25
+64   David Uche   Fmale   25   Nigeria   daviduche@gmail.com   Excellent   excellent quality   02/12/25
+65   Joy Eze   Male   25   Naija   joyeze@gmail.com   ok   good job   2025/03/10
+66   Joy Eze   M   28years   Nigeria   joyeze@gmail.com   average   vry good   2025/01/11
+67   Chioma Okafor   Fmale   28years   NG   chiomaokafor@gmail.com   ok   amazing experience   24-09-24
+68   David Uche   male   31   Naija   daviduche@gmail.com   Very good!!   great   08/01/24
+69   Chioma Okafor   Fmale   28years   Nig.   chiomaokafor@gmail.com   Excellent   i love ur product but delivery delay   19-06-24
+70   Chika John   male   22yrs   Nig.   chikajohn@gmail.com   nice   nice one   10/14/25
+71   Amaka Obi   Male   28years   NIGERIA   amakaobi@gmail.com   Excellent   amazing experience   08/06/24
+72   Mary Ann   M   24yrs   Nig.   invalid@   nice   good job   15-10-25
+73   Mary Ann   male   22yrs   Nigeria   maryann@gmail.com   average   great   2025.08.25
+74   Joy Eze   F   31   NG   joyeze@gmail.com   good   good job   09-01-25
+75   Amaka Obi   M    30    Nig.   invalid@   Excellent   nice one   2025.09.25
+76   Daniel Obi   FEMALE       NIGERIA   danielobi@gmail.com   Very good!!   vry good   09/20/24
+77   Amaka Obi   M   twenty six   Nig.   amakaobi@gmail.com   G00d   nice one   07/17/25
+78   Joy Eze   FEMALE   24yrs   Nig.   joyeze@gmail.com   average   could be better   08/03/25
+79   Mikel O.   FEMALE    30    NIGERIA   invalid@   G00d   could be better   2025.02.28
+80   David Uche   Fmale    30    NG   daviduche@gmail.com   Very good!!   could be better   24-04-25
+81   Joy Eze   M   22yrs   NG   joyeze@gmail.com   good   good job   2025.10.26
+82   David Uche   male   31   Nigeria   daviduche@gmail.com   Exellent   great   13-01-24
+83   Blessing O.   FEMALE   28years   Nig.   invalid@   ok   too slow service   2024.04.03
+84   Chioma Okafor   M   24yrs   Naija   chiomaokafor@gmail.com   good   good job   2024.10.28
+85   Joy Eze   Male   28years   NG   joyeze@gmail.com   nice   great   2025.09.02
+86   Daniel Obi   FEMALE   twenty six   Nigeria   danielobi@gmail.com   average   good job   01/18/25
+87   Mary Ann   F       Naija   maryann@gmail.com   nice   excellent quality   2025/05/05
+88   Chioma Okafor   F   31   NIGERIA   chiomaokafor@gmail.com   Very good!!   okay but slow reply   2025.01.28
+89   Joy Eze   Fmale   25   Nigeria   joyeze@gmail.com   nice   okay but slow reply   23-05-25
+90   Chika John   FEMALE    30    NIGERIA   invalid@   Exellent   okay but slow reply   12/01/24
+91   David Uche   F   28years   Naija   daviduche@gmail.com   Excellent   excellent quality   2024.11.08
+92   Daniel Obi   FEMALE   24yrs   NIGERIA   danielobi@gmail.com   nice   good job   2025.07.03
+93   Blessing O.   F   twenty six   NG   blessingo.@gmail.com   good   too slow service   2024.07.13
+94   Daniel Obi   F   31   Naija   danielobi@gmail.com   nice   amazing experience   2024.01.05
+95   Mikel O.   M       NG   invalid@   Very good!!   good job   2024/04/06
+96       FEMALE   24yrs   Nigeria   @gmail.com   Very good!!   nice one   21-09-25
+97   Amaka Obi   M   25   Naija   amakaobi@gmail.com   nice   okay but slow reply   01/20/25
+98   Blessing O.   M   24yrs   Nigeria   blessingo.@gmail.com   G00d   great   02/23/24
+99   Blessing O.   M   31   Naija   blessingo.@gmail.com   Exellent   could be better   11-05-25
+100   Mary Ann   F   28years   NIGERIA   invalid@   Very good!!   great   08-03-24
+101   Chioma Okafor   Fmale   24yrs   NG   chiomaokafor@gmail.com   ok   excellent quality   2024.06.20
+102   Chioma Okafor   Male   24yrs   NIGERIA   chiomaokafor@gmail.com   nice   nice one   14-11-24
+103   Blessing O.   Male   24yrs   NG   blessingo.@gmail.com   ok   great   2025.05.04
+104   Chioma Okafor   Male   25   Nig.   chiomaokafor@gmail.com   G00d   good job   2025/04/25
+105   David Uche   male   28years   Naija   daviduche@gmail.com   nice   vry good   2025/06/23
+106   Amaka Obi   Fmale   31   NG   amakaobi@gmail.com   Exellent   nice one   04/22/24
+107   Blessing O.   Male   28years   NG   blessingo.@gmail.com   G00d   vry good   2025/05/21
+108   Mikel O.   F   24yrs   Naija   mikelo.@gmail.com   average   nice one   23-06-24
+109   Mikel O.   M   25   Nig.   mikelo.@gmail.com   ok   great   2025.09.10
+110   Daniel Obi   Fmale   31   Naija   danielobi@gmail.com   Excellent   excellent quality   08/22/24
+111   Mary Ann   F   31   NG   maryann@gmail.com   nice   vry good   12/29/24
+112   Mary Ann   Male   24yrs   NG   maryann@gmail.com   ok   okay but slow reply   2025.06.30
+113   Chika John   Fmale    30    Naija   chikajohn@gmail.com   Exellent   i love ur product but delivery delay   06/06/25
+114   Chika John   Male   24yrs   NG   chikajohn@gmail.com   average   i love ur product but delivery delay   2025/03/10
+115   Blessing O.   male   31   Naija   blessingo.@gmail.com   ok   excellent quality   04/12/25
+116   Blessing O.   male   24yrs   Nig.   blessingo.@gmail.com   nice   great   03/14/24
+117   Tunde Ade   male   24yrs   Naija   tundeade@gmail.com   G00d   too slow service   08/06/24
+118   Tunde Ade   Male   25   NG   tundeade@gmail.com   Very good!!   great   08-07-24
+119   Mary Ann   Fmale       NIGERIA   maryann@gmail.com   ok   okay but slow reply   25-04-25
+120   Amaka Obi   Fmale   31   Nig.   amakaobi@gmail.com   Exellent   excellent quality   05/21/25
+121   Tunde Ade   M   31   NG   tundeade@gmail.com   ok   good job   04/16/24
+122   Mary Ann   FEMALE   22yrs   Nigeria   maryann@gmail.com   ok   great   10/09/25
+123   Chioma Okafor   F   22yrs   Naija   chiomaokafor@gmail.com   average   nice one   2025.08.24
+124   Mary Ann   male   22yrs   Nigeria   maryann@gmail.com   good   good job   2024/02/12
+125   Mikel O.   Male   28years   Naija   mikelo.@gmail.com   ok   vry good   04/29/24
+126   Blessing O.   FEMALE   24yrs   Nigeria   blessingo.@gmail.com   Very good!!   okay but slow reply   02/28/24
+127   Blessing O.   Male   twenty six   Nig.   blessingo.@gmail.com   G00d   excellent quality   2025/04/19
+128   Blessing O.   F   28years   NIGERIA   blessingo.@gmail.com   good   vry good   11/17/24
+129       M       Nigeria   @gmail.com   Very good!!   vry good   10-10-24
+130   David Uche   M       Nigeria   daviduche@gmail.com   nice   good job   04/07/24
+131   Mary Ann   Male   24yrs   NIGERIA   maryann@gmail.com   Excellent   amazing experience   2025.01.06
+132   Chika John   Male   31   Nigeria   chikajohn@gmail.com   ok   good job   2025.05.10
+133   Daniel Obi   Fmale    30    Nig.   invalid@   average   nice one   2025.09.10
+134   Mary Ann   F   25   NIGERIA   maryann@gmail.com   average   vry good   2024.12.14
+135   Daniel Obi   F   22yrs   Nig.   danielobi@gmail.com   nice   nice one   02/11/24
+136   Mary Ann   male    30    NIGERIA   maryann@gmail.com   Excellent   amazing experience   15-04-24
+137   David Uche   Male   28years   Nigeria   daviduche@gmail.com   average   good job   2025/08/29
+138   Daniel Obi   F   31   Nigeria   invalid@   Very good!!   nice one   2024/01/01
+139   David Uche   F    30    Nigeria   daviduche@gmail.com   average   vry good   2024.07.23
+140   Mikel O.   M   twenty six   NIGERIA   invalid@   G00d   good job   02/19/24
+141   Mary Ann   M   31   Nig.   maryann@gmail.com   average   too slow service   10-08-25
+142   Tunde Ade   Male   22yrs   Nigeria   tundeade@gmail.com   Exellent   vry good   2025/08/26
+143   Joy Eze   F   22yrs   Nig.   joyeze@gmail.com   G00d   amazing experience   03/18/24
+144   Blessing O.   M   twenty six   NG   blessingo.@gmail.com   nice   okay but slow reply   04/15/25
+145   Mikel O.   Male    30    NIGERIA   mikelo.@gmail.com   average   great   2024.08.31
+146       F       NIGERIA   @gmail.com   nice   i love ur product but delivery delay   08/02/25
+147   Chika John   Fmale   24yrs   NG   chikajohn@gmail.com   Exellent   nice one   23-05-25
+148   Mikel O.   M   25   Nig.   mikelo.@gmail.com   ok   okay but slow reply   04/12/24
+149   Mary Ann   F   22yrs   Naija   invalid@   nice   good job   31-01-25
+150   Amaka Obi   Fmale   24yrs   NG   amakaobi@gmail.com   Exellent   could be better   18-08-24
+151   Chika John   F   24yrs   Naija   chikajohn@gmail.com   G00d   good job   08/27/24
+152   Chioma Okafor   Male   25   NG   chiomaokafor@gmail.com   G00d   nice one   2024/08/20
+153   Chioma Okafor   Male   24yrs   Nigeria   invalid@   average   amazing experience   2024.10.19
+154   Chika John   M   28years   Naija   chikajohn@gmail.com   nice   great   2024/04/27
+155   Amaka Obi   Male   31   Naija   amakaobi@gmail.com   nice   nice one   2024.02.13
+156   Chika John   M       NIGERIA   chikajohn@gmail.com   Excellent   vry good   2025/06/16
+157   Tunde Ade   F   22yrs   Nig.   tundeade@gmail.com   ok   great   2024/03/26
+158   Chioma Okafor   male   25   Naija   chiomaokafor@gmail.com   ok   excellent quality   2025.08.05
+159   Daniel Obi   M       Nigeria   danielobi@gmail.com   nice   too slow service   2025.10.24
+160   Chioma Okafor   M    30    NIGERIA   chiomaokafor@gmail.com   Excellent   okay but slow reply   2024.11.08
+161   Tunde Ade   male   22yrs   Nig.   tundeade@gmail.com   good   could be better   2024.03.17
+162   Chika John   FEMALE   25   NIGERIA   chikajohn@gmail.com   nice   i love ur product but delivery delay   2024.08.01
+163   Joy Eze   male   28years   NG   invalid@   good   great   2025/10/10
+164   David Uche   FEMALE   25   NIGERIA   daviduche@gmail.com   Excellent   nice one   2024/09/15
+165   Amaka Obi   M       Naija   amakaobi@gmail.com   nice   i love ur product but delivery delay   2024/11/26
+166   Chioma Okafor   male   31   NIGERIA   chiomaokafor@gmail.com   Exellent   amazing experience   06/05/24
+167   Amaka Obi   FEMALE   28years   NIGERIA   amakaobi@gmail.com   Exellent   too slow service   2025/08/01
+168   Daniel Obi   F   31   NIGERIA   danielobi@gmail.com   Excellent   okay but slow reply   23-10-24
+169   Blessing O.   Fmale   31   NIGERIA   blessingo.@gmail.com   Very good!!   too slow service   15-08-25
+170   Mikel O.   M   28years   NIGERIA   mikelo.@gmail.com   nice   nice one   14-11-24
+171   Amaka Obi   F       Nig.   amakaobi@gmail.com   Very good!!   i love ur product but delivery delay   2024/09/17
+172   David Uche   Fmale   22yrs   Nigeria   daviduche@gmail.com   Very good!!   i love ur product but delivery delay   07/08/24
+173   Mary Ann   Fmale   24yrs   Nig.   maryann@gmail.com   Very good!!   excellent quality   05/31/25
+174   Tunde Ade   male   twenty six   NG   tundeade@gmail.com   average   vry good   2024/05/23
+175   Amaka Obi   F    30    Nigeria   amakaobi@gmail.com   G00d   good job   2024/03/25
+176   Joy Eze   FEMALE   25   NG   joyeze@gmail.com   nice   vry good   2024.06.28
+177   Chioma Okafor   Fmale       NIGERIA   chiomaokafor@gmail.com   Exellent   great   2025.01.08
+178   Blessing O.   male       Nigeria   blessingo.@gmail.com   ok   nice one   2024/12/21
+179   Joy Eze   FEMALE   twenty six   Naija   joyeze@gmail.com   good   too slow service   2025.03.11
+180   Blessing O.   Male   25   Nig.   blessingo.@gmail.com   good   vry good   2024/07/21
+181   Mikel O.   M   24yrs   NIGERIA   mikelo.@gmail.com   nice   excellent quality   2025.08.02
+182       Male   22yrs   NIGERIA   @gmail.com   good   excellent quality   2024.02.10
+183   Chioma Okafor   Male    30    Naija   chiomaokafor@gmail.com   good   vry good   12/24/24
+184   Tunde Ade   M   31   Nigeria   tundeade@gmail.com   Very good!!   excellent quality   2025/04/03
+185   Chika John   FEMALE   25   Nigeria   invalid@   Excellent   good job   2025.05.29
+186   Chika John   male   28years   Naija   chikajohn@gmail.com   G00d   okay but slow reply   2025.05.08
+187   Tunde Ade   F   31   NIGERIA   tundeade@gmail.com   ok   excellent quality   2024.04.14
+188   Mikel O.   Male       Nigeria   mikelo.@gmail.com   nice   too slow service   2025.04.13
+189   Chika John   male   28years   Naija   chikajohn@gmail.com   Excellent   nice one   07-02-24
+190   Daniel Obi   M   24yrs   NG   danielobi@gmail.com   good   too slow service   20-03-25
+191       FEMALE   24yrs   Nig.   invalid@   ok   nice one   2025.05.15
+192   David Uche   Fmale   31   Naija   daviduche@gmail.com   good   too slow service   2025.05.10
+193   Daniel Obi   Male   22yrs   NIGERIA   danielobi@gmail.com   good   good job   2024/02/29
+194   Daniel Obi   Male   31   Nig.   invalid@   G00d   i love ur product but delivery delay   30-08-25
+195   Joy Eze   male       Nig.   joyeze@gmail.com   average   excellent quality   05/02/24
+196   Blessing O.   M   twenty six   NG   blessingo.@gmail.com   Excellent   good job   02/18/25
+197   Daniel Obi   M   22yrs   Nig.   danielobi@gmail.com   nice   amazing experience   2024/06/29
+198   Mikel O.   M   22yrs   Nig.   invalid@   Exellent   okay but slow reply   2024.05.12
+199   Amaka Obi   F    30    Nigeria   amakaobi@gmail.com   Excellent   excellent quality   2025.06.08
+200       Male   25   NIGERIA   @gmail.com   Excellent   i love ur product but delivery delay   10/06/25
+201   Joy Eze   Male   31   Nig.   joyeze@gmail.com   average   i love ur product but delivery delay   30-09-24
+202   Joy Eze   Male   25   NIGERIA   joyeze@gmail.com   Very good!!   amazing experience   2025/08/04
+203   Joy Eze   M   25   Nig.   joyeze@gmail.com   average   could be better   2024/03/20
+204   Chika John   FEMALE       Nigeria   chikajohn@gmail.com   G00d   great   2024.07.12
+205       Male   31   Naija   @gmail.com   average   okay but slow reply   06-06-25
+206   Blessing O.   F       Nigeria   blessingo.@gmail.com   nice   vry good   01/21/24
+207   Joy Eze   Male   twenty six   NG   joyeze@gmail.com   good   too slow service   2025.05.24
+208   Daniel Obi   FEMALE   25   NIGERIA   danielobi@gmail.com   ok   excellent quality   11-02-25
+209   Chioma Okafor   FEMALE    30    NG   chiomaokafor@gmail.com   nice   excellent quality   28-11-24
+210   Daniel Obi   F   28years   Nigeria   danielobi@gmail.com   average   excellent quality   08/09/24
+211   Daniel Obi   male       Nig.   danielobi@gmail.com   Exellent   could be better   14-06-24
+212   Amaka Obi   F       Nig.   amakaobi@gmail.com   Exellent   okay but slow reply   09/15/24
+213   Daniel Obi   F   24yrs   Nig.   invalid@   good   vry good   2025.04.01
+214   Amaka Obi   F   28years   Nig.   amakaobi@gmail.com   ok   nice one   01-01-24
+215   Chika John   M   31   Nig.   chikajohn@gmail.com   G00d   excellent quality   27-01-24
+216   Blessing O.   Male   28years   Nig.   blessingo.@gmail.com   Very good!!   okay but slow reply   2024/04/30
+217   David Uche   Male   24yrs   Nig.   daviduche@gmail.com   Very good!!   nice one   2024/04/10
+218   Amaka Obi   Male   24yrs   Naija   amakaobi@gmail.com   good   nice one   12/30/24
+219   Blessing O.   F   24yrs   Nigeria   blessingo.@gmail.com   ok   amazing experience   2024.04.20
+220   Joy Eze   Fmale   22yrs   Nig.   joyeze@gmail.com   nice   vry good   2025.09.26
+221   Chioma Okafor   FEMALE   31   NG   chiomaokafor@gmail.com   Exellent   okay but slow reply   2025/02/26
+222   Chioma Okafor   M   25   Nig.   chiomaokafor@gmail.com   average   i love ur product but delivery delay   2024.03.21
+223   Joy Eze   M   24yrs   NIGERIA   joyeze@gmail.com   G00d   okay but slow reply   2024/03/01
+224   David Uche   male   31   Nigeria   daviduche@gmail.com   Very good!!   nice one   02/20/24
+225   Mikel O.   Fmale   25   Nigeria   mikelo.@gmail.com   ok   good job   2024/07/30
+226   Joy Eze   male   twenty six   NIGERIA   joyeze@gmail.com   average   too slow service   2024/04/10
+227   Blessing O.   male   31   NIGERIA   blessingo.@gmail.com   Very good!!   good job   06/01/24
+228   Chika John   FEMALE   31   NG   chikajohn@gmail.com   Very good!!   could be better   2024/05/24
+229   Mary Ann   Fmale   22yrs   Nig.   maryann@gmail.com   average   nice one   14-05-25
+230   Mikel O.   M   22yrs   NG   mikelo.@gmail.com   nice   okay but slow reply   2025.04.24
+231   David Uche   Fmale   twenty six   Nig.   daviduche@gmail.com   ok   nice one   03-01-25
+232   Chioma Okafor   M       Nigeria   chiomaokafor@gmail.com   Exellent   could be better   13-02-24
+233   Blessing O.   FEMALE       Naija   blessingo.@gmail.com   average   nice one   2025/03/16
+234   Tunde Ade   FEMALE   24yrs   Nig.   invalid@   ok   good job   2025/01/04
+235   Chika John   Male       Naija   chikajohn@gmail.com   Exellent   nice one   2025/10/13
+236   Daniel Obi   Fmale   twenty six   Naija   invalid@   ok   excellent quality   2024.12.01
+237   Chika John   male   twenty six   Nig.   invalid@   nice   amazing experience   2024/03/01
+238   Chika John   Fmale    30    NG   chikajohn@gmail.com   nice   vry good   2024.02.11
+239       Male   24yrs   Naija   @gmail.com   Exellent   nice one   2024.02.17
+240   Chika John   F   twenty six   NIGERIA   chikajohn@gmail.com   Exellent   could be better   07-04-25
+241   David Uche   Male       Nig.   daviduche@gmail.com   ok   great   21-07-25
+242   Amaka Obi   FEMALE   31   Nig.   amakaobi@gmail.com   average   amazing experience   11/28/24
+243   Tunde Ade   M   31   Naija   tundeade@gmail.com   average   vry good   02-10-24
+244   Blessing O.   F       Nig.   invalid@   average   vry good   2025/06/01
+245   Chika John   M       NG   chikajohn@gmail.com   Very good!!   vry good   08/18/24
+246   Blessing O.   F    30    Naija   blessingo.@gmail.com   Exellent   could be better   2025.10.03
+247   Amaka Obi   Male       NIGERIA   amakaobi@gmail.com   average   good job   2024.08.26
+248   Chika John   FEMALE   31   Naija   invalid@   Exellent   amazing experience   2025.05.09
+249   Tunde Ade   male    30    Nig.   tundeade@gmail.com   ok   nice one   29-12-24
+250   Blessing O.   male   24yrs   NG   blessingo.@gmail.com   Very good!!   excellent quality   08/10/25
+251   Mary Ann   M       Naija   invalid@   Excellent   excellent quality   05/31/24
+252   David Uche   FEMALE   28years   NIGERIA   daviduche@gmail.com   good   could be better   10/14/24
+253   Mary Ann   FEMALE       Nigeria   invalid@   G00d   too slow service   10/08/24
+254   Mary Ann   FEMALE   22yrs   NG   maryann@gmail.com   nice   could be better   01/10/24
+255   Blessing O.   M       NIGERIA   blessingo.@gmail.com   nice   nice one   2024/10/24
+256   Blessing O.   male   31   NG   blessingo.@gmail.com   G00d   could be better   2025/04/23
+257   Amaka Obi   male   twenty six   Naija   amakaobi@gmail.com   nice   too slow service   2025/05/07
+258   Joy Eze   male       NIGERIA   joyeze@gmail.com   ok   too slow service   07/05/25
+259       Fmale   22yrs   Nig.   @gmail.com   nice   vry good   11/21/24
+260   Amaka Obi   FEMALE   twenty six   Nig.   amakaobi@gmail.com   Very good!!   great   2024/11/19
+261   Tunde Ade   male   28years   NG   tundeade@gmail.com   Very good!!   could be better   11-03-25
+262   Blessing O.   Male       Nigeria   blessingo.@gmail.com   Very good!!   amazing experience   29-03-25
+263   Tunde Ade   Fmale   twenty six   NG   tundeade@gmail.com   average   okay but slow reply   2024.09.12
+264   Mary Ann   male       Naija   maryann@gmail.com   average   i love ur product but delivery delay   05/26/25
+265   Tunde Ade   male   twenty six   Nigeria   tundeade@gmail.com   G00d   could be better   2025/09/14
+266   Chika John   Fmale   25   NIGERIA   chikajohn@gmail.com   ok   okay but slow reply   2024.06.28
+267   Chika John   FEMALE   31   NIGERIA   chikajohn@gmail.com   ok   i love ur product but delivery delay   2024.07.08
+268   Joy Eze   male   25   Nigeria   joyeze@gmail.com   Exellent   too slow service   2024.02.27
+269   Amaka Obi   Fmale   24yrs   Nig.   amakaobi@gmail.com   Exellent   could be better   01/13/24
+270   Daniel Obi   Fmale   28years   Naija   danielobi@gmail.com   Exellent   i love ur product but delivery delay   2025.01.01
+271   Amaka Obi   Male   24yrs   Naija   amakaobi@gmail.com   nice   could be better   08-01-25
+272   Chioma Okafor   M   twenty six   NIGERIA   chiomaokafor@gmail.com   average   good job   06-04-24
+273   Joy Eze   Male       NIGERIA   joyeze@gmail.com   Excellent   good job   2024/03/23
+274   Chika John   Male   24yrs   NG   chikajohn@gmail.com   Exellent   too slow service   28-04-24
+275   Blessing O.   Fmale    30    Naija   blessingo.@gmail.com   good   i love ur product but delivery delay   19-02-25
+276   Chika John   Fmale   28years   Nigeria   chikajohn@gmail.com   Very good!!   i love ur product but delivery delay   05/13/24
+277   Chioma Okafor   Fmale   28years   Nigeria   chiomaokafor@gmail.com   nice   amazing experience   06-03-24
+278   Mikel O.   M   22yrs   Nig.   mikelo.@gmail.com   ok   i love ur product but delivery delay   2024.12.15
+279   Amaka Obi   Male       Nigeria   amakaobi@gmail.com   Exellent   too slow service   2025/03/25
+280   Chioma Okafor   Male       Nig.   invalid@   nice   too slow service   2025.01.10
+281   Daniel Obi   male    30    NG   invalid@   G00d   amazing experience   09/23/25
+282   Tunde Ade   FEMALE   28years   Naija   tundeade@gmail.com   Very good!!   too slow service   12-02-24
+283   David Uche   Fmale    30    NG   daviduche@gmail.com   average   vry good   11-07-25
+284   Chioma Okafor   F   28years   Nig.   invalid@   good   could be better   22-07-24
+285   Mikel O.   M   25   Naija   mikelo.@gmail.com   good   vry good   2024/05/13
+286   Mary Ann   Fmale   31   NIGERIA   maryann@gmail.com   Very good!!   excellent quality   06/10/25
+287   Chioma Okafor   M   25   NIGERIA   chiomaokafor@gmail.com   nice   i love ur product but delivery delay   2025/08/13
+288   Chika John   Fmale   25   Nig.   invalid@   good   could be better   2024.10.21
+289   Chika John   Male    30    Naija   chikajohn@gmail.com   average   amazing experience   2025/07/09
+290       male   twenty six   NG   @gmail.com   good   i love ur product but delivery delay   29-07-25
+291   Daniel Obi   FEMALE   31   Naija   danielobi@gmail.com   G00d   okay but slow reply   2024.06.01
+292   Amaka Obi   Fmale       Nig.   amakaobi@gmail.com   Very good!!   great   2025/10/28
+293   Amaka Obi   male   24yrs   Nig.   amakaobi@gmail.com   Excellent   amazing experience   2025/05/19
+294   Chioma Okafor   Male   twenty six   NG   chiomaokafor@gmail.com   Excellent   excellent quality   07/26/25
+295   Mary Ann   F   twenty six   Nig.   maryann@gmail.com   Exellent   good job   2025.05.22
+296   Amaka Obi   Fmale   22yrs   Nigeria   amakaobi@gmail.com   good   vry good   29-03-25
+297   David Uche   FEMALE   25   NIGERIA   daviduche@gmail.com   ok   could be better   2025.05.29
+298   Amaka Obi   male   31   Naija   invalid@   Excellent   vry good   2024/11/15
+299   Joy Eze   Male       NIGERIA   joyeze@gmail.com   nice   too slow service   2024/01/13
+300   Mary Ann   FEMALE   24yrs   Nig.   maryann@gmail.com   nice   nice one   05/23/24
+301   Tunde Ade   M   28years   NIGERIA   tundeade@gmail.com   Very good!!   nice one   06-12-24
+302   Blessing O.   Fmale   22yrs   Nig.   blessingo.@gmail.com   good   okay but slow reply   02-01-25
+303   Daniel Obi   male   28years   Nig.   danielobi@gmail.com   average   nice one   2024/11/29
+304   Mikel O.   FEMALE   28years   NG   mikelo.@gmail.com   average   too slow service   2024/02/05
+305   Chioma Okafor   M   31   Naija   chiomaokafor@gmail.com   average   amazing experience   23-02-24
+306   David Uche   M   28years   Nigeria   daviduche@gmail.com   Excellent   good job   04/05/25
+307   Mikel O.   M   25   Naija   mikelo.@gmail.com   Exellent   too slow service   04/03/25
+308   Tunde Ade   Male       NIGERIA   tundeade@gmail.com   Very good!!   could be better   02/15/25
+309   Joy Eze   male    30    Nigeria   joyeze@gmail.com   G00d   nice one   2024.06.16
+310   Chika John   Male       NIGERIA   chikajohn@gmail.com   Excellent   great   04-10-24
+311   Mikel O.   male   22yrs   NIGERIA   mikelo.@gmail.com   Excellent   i love ur product but delivery delay   2025/01/21
+312   Tunde Ade   F    30    Nigeria   tundeade@gmail.com   Very good!!   nice one   06/18/25
+313   Mikel O.   Male   22yrs   NIGERIA   mikelo.@gmail.com   average   could be better   2024.06.01
+314   Amaka Obi   F    30    NG   amakaobi@gmail.com   good   excellent quality   19-08-24
+315   Tunde Ade   Male   twenty six   NG   invalid@   nice   nice one   12-05-24
+316   Blessing O.   male    30    Naija   blessingo.@gmail.com   Excellent   too slow service   2025.04.22
+317   Chika John   male   twenty six   NG   invalid@   average   okay but slow reply   06/26/25
+318   Mikel O.   male   24yrs   Nigeria   mikelo.@gmail.com   average   could be better   2025.04.07
+319   Mary Ann   FEMALE   28years   NG   maryann@gmail.com   good   excellent quality   2024.08.20
+320   Chioma Okafor   F    30    NG   invalid@   nice   could be better   2024.07.19
+321   Mikel O.   F   24yrs   NG   mikelo.@gmail.com   Very good!!   okay but slow reply   2024/09/29
+322   Chika John   M       NG   invalid@   nice   amazing experience   01/17/24
+323   Joy Eze   Fmale   31   Naija   joyeze@gmail.com   Very good!!   okay but slow reply   26-03-25
+324   Joy Eze   Fmale   24yrs   Nigeria   joyeze@gmail.com   Exellent   okay but slow reply   31-01-24
+325   Chika John   Fmale   28years   Nigeria   chikajohn@gmail.com   G00d   i love ur product but delivery delay   2025.10.13
+326   Tunde Ade   F   31   Naija   tundeade@gmail.com   good   could be better   2024/03/07
+327   Joy Eze   F   twenty six   Nig.   joyeze@gmail.com   Very good!!   amazing experience   2024/10/16
+328   Tunde Ade   M    30    Nigeria   tundeade@gmail.com   ok   good job   2024/05/31
+329   Chika John   Fmale   24yrs   NIGERIA   chikajohn@gmail.com   ok   excellent quality   2024/09/28
+330       M   twenty six   Nig.   @gmail.com   Excellent   nice one   15-03-25
+331   David Uche   FEMALE   24yrs   Naija   daviduche@gmail.com   nice   okay but slow reply   04/10/24
+332   Chika John   FEMALE   25   NIGERIA   invalid@   G00d   good job   18-06-24
+333   Amaka Obi   Fmale       Nig.   amakaobi@gmail.com   good   i love ur product but delivery delay   05/01/24
+334   Amaka Obi   F   twenty six   Naija   amakaobi@gmail.com   Very good!!   okay but slow reply   2025/05/10
+335   Joy Eze   Fmale    30    Naija   joyeze@gmail.com   Exellent   okay but slow reply   2024.04.19
+336   Mikel O.   FEMALE       Nig.   mikelo.@gmail.com   Exellent   good job   2025.04.21
+337   Daniel Obi   male       Naija   danielobi@gmail.com   Very good!!   too slow service   2025/05/13
+338   Daniel Obi   M   twenty six   Nig.   danielobi@gmail.com   Very good!!   great   2024.06.16
+339       Male   22yrs   Nigeria   @gmail.com   ok   okay but slow reply   2024.04.16
+340   Daniel Obi   FEMALE    30    Naija   danielobi@gmail.com   ok   okay but slow reply   2024.01.22
+341   Mikel O.   F   31   NG   mikelo.@gmail.com   Very good!!   too slow service   04/18/24
+342   Tunde Ade   M    30    NIGERIA   tundeade@gmail.com   Exellent   i love ur product but delivery delay   22-03-25
+343   Amaka Obi   Male   24yrs   Nig.   amakaobi@gmail.com   G00d   vry good   04/13/25
+344   Amaka Obi   Male    30    Naija   amakaobi@gmail.com   Exellent   i love ur product but delivery delay   2024/02/25
+345   Blessing O.   M    30    NIGERIA   blessingo.@gmail.com   Exellent   amazing experience   2025/06/03
+346   Mikel O.   male       NIGERIA   mikelo.@gmail.com   Excellent   vry good   06/22/25
+347   Daniel Obi   FEMALE   22yrs   Nigeria   danielobi@gmail.com   Very good!!   great   2024/02/04
+348   Joy Eze   Fmale    30    Naija   joyeze@gmail.com   nice   good job   04/05/24
+349   Daniel Obi   male       Nig.   invalid@   ok   great   04/18/24
+350   Chika John   F   28years   NG   chikajohn@gmail.com   good   amazing experience   19-08-25
+351   David Uche   FEMALE   28years   NG   daviduche@gmail.com   Very good!!   amazing experience   07/12/24
+352   Chioma Okafor   FEMALE   31   Nig.   chiomaokafor@gmail.com   Very good!!   vry good   05/18/25
+353   Tunde Ade   Male   31   Nigeria   tundeade@gmail.com   Excellent   too slow service   12/26/24
+354   Chioma Okafor   Male   twenty six   NG   chiomaokafor@gmail.com   Very good!!   too slow service   2025.06.04
+355   Joy Eze   FEMALE    30    Nigeria   joyeze@gmail.com   ok   vry good   2025.08.02
+356   Blessing O.   M   24yrs   Nig.   blessingo.@gmail.com   average   good job   2025/05/26
+357   Tunde Ade   F   31   Naija   tundeade@gmail.com   G00d   good job   2025/03/20
+358   Daniel Obi   F   25   Nig.   danielobi@gmail.com   Excellent   could be better   2024.07.10
+359   Mary Ann   M   31   Nigeria   maryann@gmail.com   average   i love ur product but delivery delay   2024.03.31
+360   Mary Ann   Fmale   24yrs   Nig.   maryann@gmail.com   average   amazing experience   2025.07.26
+361   Tunde Ade   male   twenty six   Nig.   tundeade@gmail.com   G00d   excellent quality   2024/06/15
+362   Chioma Okafor   M   25   NG   chiomaokafor@gmail.com   G00d   nice one   2024.11.01
+363   Amaka Obi   Male       Nigeria   amakaobi@gmail.com   ok   excellent quality   2025.03.04
+364   Mary Ann   M   31   NG   maryann@gmail.com   nice   i love ur product but delivery delay   2025.05.30
+365   Tunde Ade   Male   25   NG   invalid@   average   excellent quality   2025.10.23
+366   Chika John   F   24yrs   NIGERIA   chikajohn@gmail.com   Excellent   amazing experience   2025/08/19
+367   Tunde Ade   male   31   Nig.   invalid@   nice   amazing experience   2024/03/29
+368   Blessing O.   male   twenty six   Naija   blessingo.@gmail.com   Excellent   vry good   08/26/24
+369   Chika John   FEMALE   22yrs   NIGERIA   chikajohn@gmail.com   Exellent   could be better   05-01-24
+370   Tunde Ade   FEMALE    30    Nig.   tundeade@gmail.com   Exellent   too slow service   2025.07.24
+371   Amaka Obi   Male   25   NIGERIA   amakaobi@gmail.com   good   i love ur product but delivery delay   11/22/24
+372   Daniel Obi   male   28years   NIGERIA   danielobi@gmail.com   Exellent   amazing experience   07/22/25
+373   Chika John   F   twenty six   Nig.   chikajohn@gmail.com   ok   amazing experience   27-03-25
+374   Chika John   F   twenty six   NG   chikajohn@gmail.com   nice   great   2024.12.17
+375   Mary Ann   FEMALE       NG   maryann@gmail.com   Exellent   nice one   13-01-25
+376   Chioma Okafor   F   22yrs   Nigeria   chiomaokafor@gmail.com   nice   amazing experience   2024/04/03
+377   David Uche   M       Nigeria   invalid@   average   okay but slow reply   05/02/24
+378       FEMALE   24yrs   Nigeria   @gmail.com   ok   amazing experience   2025/03/07
+379   David Uche   F    30    NG   daviduche@gmail.com   Very good!!   too slow service   2024/07/04
+380   Tunde Ade   M   25   Nigeria   tundeade@gmail.com   nice   too slow service   11/13/24
+381   Chioma Okafor   M   twenty six   NIGERIA   chiomaokafor@gmail.com   good   could be better   02-10-25
+382   Daniel Obi   FEMALE       NG   danielobi@gmail.com   Excellent   amazing experience   10/11/25
+383   David Uche   F   25   NG   daviduche@gmail.com   Very good!!   too slow service   02/14/24
+384   Mikel O.   Male   22yrs   NG   mikelo.@gmail.com   Excellent   vry good   2025.08.05
+385   Blessing O.   Male   twenty six   Nig.   invalid@   average   excellent quality   09/20/25
+386   Daniel Obi   FEMALE   24yrs   NG   danielobi@gmail.com   Very good!!   amazing experience   2025.07.05
+387   Amaka Obi   FEMALE   22yrs   NG   amakaobi@gmail.com   Very good!!   excellent quality   12/09/24
+388   Chika John   Fmale   22yrs   Nigeria   chikajohn@gmail.com   Very good!!   excellent quality   08/29/24
+389   Mikel O.   M    30    NIGERIA   mikelo.@gmail.com   good   too slow service   2024.05.10
+390   Tunde Ade   Male   24yrs   Nig.   tundeade@gmail.com   Very good!!   okay but slow reply   2025/01/09
+391   Amaka Obi   F   twenty six   NIGERIA   amakaobi@gmail.com   ok   vry good   19-05-25
+392   Mikel O.   F   24yrs   Naija   invalid@   ok   okay but slow reply   05/10/24
+393   Chika John   F   22yrs   NG   chikajohn@gmail.com   G00d   good job   07/10/25
+394   Joy Eze   M   twenty six   Nig.   joyeze@gmail.com   average   too slow service   20-01-25
+395   Joy Eze   Fmale   twenty six   NG   joyeze@gmail.com   ok   good job   2025.05.05
+396   Chioma Okafor   M   31   NG   chiomaokafor@gmail.com   Very good!!   good job   02/02/24
+397   David Uche   M   22yrs   Naija   daviduche@gmail.com   Excellent   nice one   2024.07.21
+398   David Uche   Male   28years   Nigeria   daviduche@gmail.com   ok   okay but slow reply   10/14/24
+399   Chika John   FEMALE   24yrs   Nigeria   chikajohn@gmail.com   nice   i love ur product but delivery delay   03/26/24
+400       male   22yrs   Naija   @gmail.com   average   too slow service   10/02/25
+401   Mikel O.   FEMALE   25   Nigeria   mikelo.@gmail.com   G00d   great   02/01/25
+402   Joy Eze   M   25   Nig.   joyeze@gmail.com   Exellent   amazing experience   07/19/25
+403   David Uche   FEMALE   31   NIGERIA   daviduche@gmail.com   ok   vry good   09/29/25
+404   Mikel O.   FEMALE   25   Naija   mikelo.@gmail.com   Exellent   could be better   2024/10/27
+405   Chioma Okafor   male   28years   Nigeria   chiomaokafor@gmail.com   Excellent   excellent quality   2025/01/18
+406   Chika John   male    30    Naija   chikajohn@gmail.com   Very good!!   excellent quality   2025/04/24
+407   Tunde Ade   FEMALE   twenty six   NG   tundeade@gmail.com   ok   okay but slow reply   03-05-24
+408   Daniel Obi   M   24yrs   Nig.   danielobi@gmail.com   G00d   amazing experience   02/05/25
+409   Joy Eze   Fmale   25   Nig.   joyeze@gmail.com   nice   great   21-02-24
+410   Tunde Ade   FEMALE   25   NG   tundeade@gmail.com   good   excellent quality   08-04-25
+411   Joy Eze   Fmale   24yrs   NG   joyeze@gmail.com   nice   too slow service   12-06-24
+412   Blessing O.   FEMALE       Nigeria   blessingo.@gmail.com   ok   great   12/22/24
+413   Chioma Okafor   male    30    NIGERIA   invalid@   Exellent   okay but slow reply   2024.01.13
+414   Joy Eze   Fmale   25   Naija   joyeze@gmail.com   nice   amazing experience   17-08-24
+415   David Uche   F   22yrs   Nigeria   daviduche@gmail.com   G00d   good job   2024/02/12
+416   Chika John   F    30    Nig.   chikajohn@gmail.com   Excellent   great   14-05-25
+417   Mikel O.   M   twenty six   NIGERIA   mikelo.@gmail.com   Excellent   vry good   2024.07.23
+418   Tunde Ade   Male   twenty six   Naija   tundeade@gmail.com   Exellent   nice one   05/05/25
+419   Daniel Obi   FEMALE   31   NIGERIA   danielobi@gmail.com   Very good!!   excellent quality   2024.01.03
+420   Chioma Okafor   M   22yrs   Nigeria   chiomaokafor@gmail.com   nice   i love ur product but delivery delay   05-02-25
+421   Tunde Ade   FEMALE   22yrs   Nigeria   tundeade@gmail.com   nice   okay but slow reply   2025/07/01
+422   Mary Ann   M   22yrs   Naija   maryann@gmail.com   ok   too slow service   2024/06/23
+423   Joy Eze   FEMALE   24yrs   Naija   invalid@   nice   nice one   02/12/24
+424   Blessing O.   F    30    Naija   blessingo.@gmail.com   good   vry good   03/29/24
+425   Joy Eze   Male   22yrs   NIGERIA   joyeze@gmail.com   Excellent   okay but slow reply   2025/05/17
+426   Joy Eze   Male   25   NG   joyeze@gmail.com   good   i love ur product but delivery delay   02/19/25
+427   Mary Ann   F    30    NIGERIA   maryann@gmail.com   Excellent   excellent quality   28-01-25
+428   Daniel Obi   Male   25   NIGERIA   danielobi@gmail.com   G00d   i love ur product but delivery delay   2025.06.29
+429   Daniel Obi   male   twenty six   Nig.   danielobi@gmail.com   Very good!!   okay but slow reply   2025/02/11
+430   Chika John   F   31   NG   chikajohn@gmail.com   nice   excellent quality   11/09/24
+431   Daniel Obi   Fmale   twenty six   Nigeria   invalid@   Exellent   i love ur product but delivery delay   2024.06.30
+432   Chioma Okafor   F   25   Nigeria   chiomaokafor@gmail.com   G00d   i love ur product but delivery delay   2024/12/14
+433   Daniel Obi   M       NG   danielobi@gmail.com   G00d   i love ur product but delivery delay   28-07-25
+434   Daniel Obi   Fmale   24yrs   Naija   danielobi@gmail.com   Very good!!   nice one   08/10/24
+435   Tunde Ade   Male   28years   Naija   tundeade@gmail.com   G00d   okay but slow reply   04/30/25
+436   Joy Eze   F   twenty six   Naija   joyeze@gmail.com   good   great   2025.04.18
+437   Mikel O.   male   twenty six   Nig.   invalid@   G00d   nice one   03-09-25
+438   David Uche   F   28years   Nig.   daviduche@gmail.com   nice   too slow service   21-03-25
+439   Tunde Ade   male   twenty six   NIGERIA   invalid@   average   i love ur product but delivery delay   2024/04/25
+440   Mary Ann   male    30    Nigeria   maryann@gmail.com   Exellent   nice one   2025.07.25
+441   Daniel Obi   Fmale   22yrs   NIGERIA   danielobi@gmail.com   good   amazing experience   02/01/25
+442   Daniel Obi   male    30    Nigeria   danielobi@gmail.com   nice   great   2024.10.10
+443   Tunde Ade   FEMALE   22yrs   Naija   tundeade@gmail.com   Exellent   vry good   12-05-25
+444   Mikel O.   Fmale   31   NIGERIA   mikelo.@gmail.com   good   great   2024/06/17
+445   Joy Eze   M   24yrs   Nigeria   joyeze@gmail.com   G00d   i love ur product but delivery delay   2024/09/30
+446   Chika John   M   31   Nig.   chikajohn@gmail.com   nice   good job   04/18/25
+447   Chika John   male   28years   NG   chikajohn@gmail.com   nice   too slow service   01-04-25
+448   Mikel O.   FEMALE   24yrs   NG   mikelo.@gmail.com   good   i love ur product but delivery delay   2025/10/11
+449   David Uche   Male   31   Nigeria   daviduche@gmail.com   average   i love ur product but delivery delay   12/28/24
+450   Daniel Obi   M    30    Nigeria   danielobi@gmail.com   average   nice one   04/24/24
+451   Mary Ann   F       NG   maryann@gmail.com   good   okay but slow reply   01/21/25
+452   Chika John   Fmale   24yrs   NG   chikajohn@gmail.com   ok   too slow service   22-06-25
+453   Chika John   F   25   NG   chikajohn@gmail.com   nice   okay but slow reply   2025.03.14
+454   Chioma Okafor   Male   28years   NIGERIA   chiomaokafor@gmail.com   Very good!!   could be better   2025.09.02
+455   Daniel Obi   Fmale    30    Naija   invalid@   good   amazing experience   12/10/24
+456   Mikel O.   M   twenty six   NIGERIA   mikelo.@gmail.com   average   good job   2024.04.09
+457   Amaka Obi   Male       NIGERIA   amakaobi@gmail.com   Exellent   amazing experience   06/25/24
+458   Joy Eze   Fmale   22yrs   Nigeria   joyeze@gmail.com   Excellent   good job   09/06/25
+459   Blessing O.   FEMALE    30    NIGERIA   blessingo.@gmail.com   good   good job   2025.07.20
+460   Joy Eze   FEMALE   24yrs   NIGERIA   invalid@   average   good job   2024/12/20
+461   Tunde Ade   F   28years   Naija   tundeade@gmail.com   good   excellent quality   2024/08/13
+462   Amaka Obi   male   24yrs   Naija   amakaobi@gmail.com   good   good job   02/07/25
+463   Chika John   FEMALE   22yrs   Nig.   chikajohn@gmail.com   Exellent   could be better   2024.07.07
+464   Mikel O.   F    30    Naija   mikelo.@gmail.com   average   vry good   2024/01/05
+465   David Uche   Fmale       Nig.   daviduche@gmail.com   good   amazing experience   2024/04/07
+466   Chika John   male   28years   Nig.   chikajohn@gmail.com   good   amazing experience   2024.04.29
+467       FEMALE    30    Naija   @gmail.com   Exellent   good job   26-03-25
+468   Mikel O.   Male       NIGERIA   mikelo.@gmail.com   good   amazing experience   2025/07/15
+469   Joy Eze   M   22yrs   Nigeria   invalid@   average   amazing experience   27-05-25
+470   Tunde Ade   Fmale   31   Nigeria   tundeade@gmail.com   G00d   i love ur product but delivery delay   16-07-24
+471   Mary Ann   Male   25   NG   invalid@   nice   great   2024.11.24
+472   Blessing O.   Fmale       Nig.   blessingo.@gmail.com   good   could be better   2024.05.23
+473   Chika John   M   twenty six   Nig.   chikajohn@gmail.com   G00d   excellent quality   30-06-25
+474   Joy Eze   male   25   NIGERIA   joyeze@gmail.com   ok   amazing experience   2024/01/22
+475   Mary Ann   male   25   Nigeria   maryann@gmail.com   G00d   okay but slow reply   2025.05.13
+476   Daniel Obi   F   28years   Nig.   danielobi@gmail.com   G00d   vry good   27-10-24
+477   Mary Ann   Male   31   Naija   maryann@gmail.com   Exellent   great   09-04-24
+478   Mary Ann   M   25   NG   maryann@gmail.com   Exellent   okay but slow reply   2025.04.21
+479   Blessing O.   F    30    NIGERIA   blessingo.@gmail.com   Excellent   okay but slow reply   2025.07.03
+480   Mary Ann   Male    30    Naija   maryann@gmail.com   good   great   2025/07/01
+481   Daniel Obi   FEMALE   twenty six   Nig.   danielobi@gmail.com   ok   too slow service   2024/05/03
+482   Mikel O.   Male   24yrs   NIGERIA   mikelo.@gmail.com   average   too slow service   21-09-25
+483   Joy Eze   FEMALE   25   Nig.   invalid@   Excellent   great   25-06-25
+484   Tunde Ade   M    30    Naija   tundeade@gmail.com   Exellent   could be better   01/18/25
+485   Blessing O.   M       NG   blessingo.@gmail.com   nice   good job   24-05-24
+486   Daniel Obi   Fmale   twenty six   NIGERIA   danielobi@gmail.com   average   excellent quality   08/26/25
+487   Mary Ann   Male   24yrs   Nigeria   maryann@gmail.com   nice   good job   11/03/24
+488       male   24yrs   Nig.   @gmail.com   nice   great   29-08-25
+489   Chika John   F   24yrs   Nigeria   invalid@   average   great   06-07-24
+490   David Uche   Fmale       NG   daviduche@gmail.com   Very good!!   great   02-09-25
+491   Mary Ann   male   24yrs   Nig.   invalid@   Exellent   vry good   15-10-24
+492   Joy Eze   M   twenty six   Naija   joyeze@gmail.com   G00d   vry good   10/04/24
+493   Chika John   M   twenty six   NIGERIA   chikajohn@gmail.com   Excellent   great   09/28/24
+494   Daniel Obi   Fmale       Nig.   invalid@   nice   i love ur product but delivery delay   24-06-24
+495   Blessing O.   Male   22yrs   Nig.   blessingo.@gmail.com   G00d   excellent quality   10/24/24
+496   Daniel Obi   F   31   NIGERIA   danielobi@gmail.com   Very good!!   great   06/24/25
+497   Blessing O.   FEMALE   24yrs   Nig.   blessingo.@gmail.com   nice   vry good   04/29/25
+498   Chika John   Fmale   24yrs   Naija   chikajohn@gmail.com   Exellent   i love ur product but delivery delay   2024.01.16
+499   Chioma Okafor   Male   twenty six   NG   chiomaokafor@gmail.com   average   amazing experience   08-10-24
+500   David Uche   Fmale       NIGERIA   daviduche@gmail.com   Very good!!   too slow service   2024/01/15
+501   Blessing O.   Fmale       Nigeria   invalid@   ok   too slow service   10/15/24
+502   Mikel O.   FEMALE   twenty six   Nig.   mikelo.@gmail.com   nice   good job   03/04/24
+503   Mary Ann   F       Naija   maryann@gmail.com   nice   could be better   05/18/24
+504   Tunde Ade   FEMALE   28years   NG   tundeade@gmail.com   Exellent   could be better   04/21/24
+505   Amaka Obi   male   24yrs   Naija   amakaobi@gmail.com   average   okay but slow reply   2025.03.17
+506   Chika John   F   25   NIGERIA   chikajohn@gmail.com   average   good job   2024/01/30
+507   David Uche   Male   twenty six   Nigeria   invalid@   Exellent   good job   10-09-25
+508   Daniel Obi   M   22yrs   NG   danielobi@gmail.com   G00d   okay but slow reply   01-10-25
+509       M   twenty six   Nig.   @gmail.com   ok   great   09/15/25
+510   Daniel Obi   male       NG   danielobi@gmail.com   G00d   i love ur product but delivery delay   01-02-24
+511   Mary Ann   Fmale   28years   Nig.   maryann@gmail.com   G00d   could be better   2025.09.06
+512   Chika John   M   28years   Naija   chikajohn@gmail.com   G00d   too slow service   08/11/25
+513   Chioma Okafor   M   31   Nig.   chiomaokafor@gmail.com   average   okay but slow reply   22-03-24
+514   Blessing O.   F   twenty six   NIGERIA   invalid@   average   could be better   2025.06.16
+515   Daniel Obi   Male    30    Nigeria   danielobi@gmail.com   ok   i love ur product but delivery delay   19-04-25
+516   Daniel Obi   FEMALE    30    Nigeria   danielobi@gmail.com   nice   okay but slow reply   2025.05.03
+517   David Uche   F   25   Naija   daviduche@gmail.com   good   nice one   2025/08/12
+518   Chika John   Male   22yrs   NIGERIA   chikajohn@gmail.com   ok   too slow service   13-10-25
+519   Tunde Ade   male    30    NG   invalid@   ok   good job   2025.06.28
+520   Mikel O.   male       Naija   mikelo.@gmail.com   good   okay but slow reply   03-04-25
+521   Mary Ann   Male   28years   NIGERIA   maryann@gmail.com   average   amazing experience   10-05-25
+522   David Uche   male   25   Nigeria   daviduche@gmail.com   average   vry good   11/08/24
+523   Daniel Obi   M    30    Naija   danielobi@gmail.com   G00d   amazing experience   01/09/24
+524   Tunde Ade   F   31   NIGERIA   tundeade@gmail.com   Very good!!   nice one   03/10/25
+525   Chika John   Fmale   twenty six   Nigeria   chikajohn@gmail.com   good   could be better   2025.07.14
+526   Chioma Okafor   FEMALE   31   NG   chiomaokafor@gmail.com   Exellent   could be better   2024/09/17
+527   David Uche   F   31   NG   daviduche@gmail.com   nice   great   2024.04.15
+528       F   24yrs   Naija   @gmail.com   Excellent   i love ur product but delivery delay   2025.01.05
+529   Mikel O.   M   twenty six   Naija   mikelo.@gmail.com   Very good!!   could be better   04/16/25
+530   Chioma Okafor   FEMALE   22yrs   Nig.   chiomaokafor@gmail.com   G00d   great   2025.06.20
+531   Chioma Okafor   Male   22yrs   NG   chiomaokafor@gmail.com   Very good!!   too slow service   2024/04/03
+532       male   31   NG   invalid@   good   nice one   2025/02/21
+533   Chika John   Male   twenty six   Nig.   chikajohn@gmail.com   good   good job   15-11-24
+534   Mary Ann   FEMALE   22yrs   NIGERIA   maryann@gmail.com   Exellent   i love ur product but delivery delay   2024/07/24
+535   Mikel O.   F   22yrs   NIGERIA   mikelo.@gmail.com   good   great   17-09-24
+536   David Uche   male   31   NIGERIA   daviduche@gmail.com   nice   good job   2024.09.18
+537   Chioma Okafor   F   31   NG   chiomaokafor@gmail.com   Very good!!   good job   2024.04.30
+538   Amaka Obi   FEMALE    30    NIGERIA   amakaobi@gmail.com   Excellent   great   18-12-24
+539   Mikel O.   Male   22yrs   Nigeria   mikelo.@gmail.com   Very good!!   good job   10-07-25
+540   Chioma Okafor   Male   24yrs   Nigeria   chiomaokafor@gmail.com   nice   too slow service   19-09-25
+541   Daniel Obi   Fmale   25   Nigeria   danielobi@gmail.com   nice   amazing experience   2025.05.19
+542   David Uche   Fmale   twenty six   NIGERIA   daviduche@gmail.com   nice   amazing experience   2025.01.23
+543   Chioma Okafor   Fmale       Nigeria   chiomaokafor@gmail.com   ok   good job   14-10-25
+544   Blessing O.   M       Nig.   blessingo.@gmail.com   G00d   great   2024/01/16
+545   Daniel Obi   male   twenty six   NG   danielobi@gmail.com   nice   vry good   08-02-25
+546   Mary Ann   Male       Nigeria   invalid@   Excellent   good job   2024/04/03
+547   Chioma Okafor   M   24yrs   NIGERIA   chiomaokafor@gmail.com   Exellent   good job   31-01-25
+548   Mary Ann   F       NIGERIA   maryann@gmail.com   G00d   okay but slow reply   04/30/25
+549   Mikel O.   Male   25   Nig.   mikelo.@gmail.com   average   okay but slow reply   15-03-24
+550   Tunde Ade   FEMALE       NIGERIA   tundeade@gmail.com   average   okay but slow reply   26-01-25
+551   Blessing O.   Male   28years   NIGERIA   blessingo.@gmail.com   Very good!!   excellent quality   2024.09.16
+552   Blessing O.   FEMALE   31   NIGERIA   blessingo.@gmail.com   ok   amazing experience   07/27/24
+553   Blessing O.   Male   22yrs   Naija   invalid@   good   excellent quality   2024.11.19
+554   Blessing O.   Male   24yrs   NIGERIA   blessingo.@gmail.com   G00d   too slow service   2025.04.01
+555   Mikel O.   Fmale   28years   NIGERIA   invalid@   G00d   amazing experience   2025.04.24
+556   David Uche   M    30    Nigeria   daviduche@gmail.com   nice   too slow service   2024/03/14
+557   Tunde Ade   F   25   NG   tundeade@gmail.com   average   excellent quality   2024/07/24
+558   Mary Ann   FEMALE   twenty six   NIGERIA   maryann@gmail.com   Very good!!   too slow service   2024.07.15
+559   Amaka Obi   M   28years   NIGERIA   amakaobi@gmail.com   ok   vry good   2025.10.02
+560   Daniel Obi   F    30    Naija   danielobi@gmail.com   good   great   02/14/24
+561   Tunde Ade   FEMALE       NG   tundeade@gmail.com   Very good!!   nice one   2025/02/12
+562   Daniel Obi   FEMALE   24yrs   NG   danielobi@gmail.com   good   good job   24-08-24
+563   Daniel Obi   Fmale    30    NG   danielobi@gmail.com   nice   excellent quality   07-02-24
+564   David Uche   F   31   NG   daviduche@gmail.com   average   great   06/04/24
+565   Mary Ann   FEMALE    30    Nig.   maryann@gmail.com   good   excellent quality   2024/12/13
+566   Chioma Okafor   Male   28years   NIGERIA   chiomaokafor@gmail.com   Very good!!   vry good   08/27/25
+567   Blessing O.   Fmale    30    Naija   blessingo.@gmail.com   nice   too slow service   2025.03.11
+568   Tunde Ade   FEMALE   25   NG   tundeade@gmail.com   average   good job   2025/10/19
+569   David Uche   Male       Nig.   daviduche@gmail.com   G00d   vry good   07/11/25
+570   Joy Eze   M       NG   joyeze@gmail.com   Very good!!   too slow service   06/03/25
+571   Daniel Obi   male   22yrs   Nig.   danielobi@gmail.com   G00d   excellent quality   2025.04.17
+572   Joy Eze   F       NG   joyeze@gmail.com   good   okay but slow reply   2024/01/07
+573   David Uche   Fmale   31   NIGERIA   daviduche@gmail.com   ok   vry good   2025.07.18
+574   Chioma Okafor   Male   24yrs   NIGERIA   chiomaokafor@gmail.com   Excellent   okay but slow reply   01/17/24
+575   Joy Eze   M   25   NIGERIA   joyeze@gmail.com   nice   amazing experience   2024/03/30
+576   David Uche   FEMALE   24yrs   Nig.   daviduche@gmail.com   G00d   could be better   03/02/25
+577   David Uche   FEMALE   22yrs   Naija   daviduche@gmail.com   Excellent   good job   06-05-24
+578   Joy Eze   M   twenty six   Nigeria   joyeze@gmail.com   ok   i love ur product but delivery delay   2024.10.30
+579   Joy Eze   M   25   NIGERIA   joyeze@gmail.com   nice   great   2024.05.27
+580   Blessing O.   male   25   NG   blessingo.@gmail.com   Exellent   excellent quality   2024/07/19
+581   Joy Eze   Fmale    30    Nig.   joyeze@gmail.com   G00d   nice one   03/30/24
+582   Amaka Obi   FEMALE       Nig.   amakaobi@gmail.com   nice   could be better   2025.09.06
+583   Tunde Ade   Male   28years   NIGERIA   tundeade@gmail.com   good   nice one   12/16/24
+584   Chika John   male   24yrs   NIGERIA   chikajohn@gmail.com   ok   vry good   05-04-25
+585   Tunde Ade   F   24yrs   NG   tundeade@gmail.com   Excellent   great   05-06-25
+586   David Uche   M   twenty six   NIGERIA   daviduche@gmail.com   nice   nice one   2024/02/15
+587   Chioma Okafor   FEMALE   22yrs   Nig.   chiomaokafor@gmail.com   Excellent   vry good   2024/03/02
+588   David Uche   male   31   Nigeria   daviduche@gmail.com   average   good job   10/24/25
+589   Chika John   male   28years   Naija   chikajohn@gmail.com   Exellent   excellent quality   09/15/25
+590   Tunde Ade   Male   25   Nigeria   tundeade@gmail.com   Excellent   amazing experience   2024.10.05
+591   Daniel Obi   Fmale   25   Naija   danielobi@gmail.com   Excellent   too slow service   2024.12.05
+592   Amaka Obi   Male   22yrs   Nigeria   amakaobi@gmail.com   Very good!!   nice one   23-07-25
+593   Joy Eze   F   31   Naija   joyeze@gmail.com   Very good!!   i love ur product but delivery delay   02/15/25
+594   David Uche   male   24yrs   Nigeria   daviduche@gmail.com   G00d   too slow service   03/30/25
+595   Mikel O.   FEMALE   25   Nigeria   mikelo.@gmail.com   nice   good job   14-08-25
+596       male   22yrs   NG   @gmail.com   Exellent   excellent quality   02-09-25
+597   Chika John   male   24yrs   Nig.   chikajohn@gmail.com   average   i love ur product but delivery delay   31-07-24
+598   Daniel Obi   M       NG   danielobi@gmail.com   nice   i love ur product but delivery delay   2024.03.08
+599   Tunde Ade   F   24yrs   NG   tundeade@gmail.com   good   too slow service   2025/05/08
+600   Mary Ann   Male   twenty six   NG   invalid@   ok   amazing experience   2024/11/30
+601   Mary Ann   F   twenty six   NIGERIA   invalid@   Excellent   vry good   2025.10.30
+602   David Uche   male   25   Nig.   daviduche@gmail.com   ok   excellent quality   2024/12/01
+603   Tunde Ade   Male   22yrs   Nig.   tundeade@gmail.com   nice   vry good   12/08/24
+604   Joy Eze   male   31   NIGERIA   joyeze@gmail.com   good   excellent quality   2024.07.03
+605   Joy Eze   male   31   Naija   invalid@   Excellent   great   08/21/25
+606   David Uche   Fmale   22yrs   Nig.   daviduche@gmail.com   good   vry good   01/16/24
+607   Chioma Okafor   FEMALE   22yrs   NIGERIA   chiomaokafor@gmail.com   average   amazing experience   09/12/24
+608   David Uche   F       NG   invalid@   Exellent   amazing experience   25-02-25
+609   Chika John   M   31   NIGERIA   chikajohn@gmail.com   nice   could be better   09/17/24
+610   Tunde Ade   Fmale   twenty six   NG   invalid@   Very good!!   vry good   2024.01.10
+611   Joy Eze   M   22yrs   NG   joyeze@gmail.com   Exellent   excellent quality   20-07-24
+612   Blessing O.   Male   24yrs   Naija   blessingo.@gmail.com   average   great   07/06/24
+613   Mikel O.   Male   31   NG   mikelo.@gmail.com   good   amazing experience   2025.10.03
+614   Tunde Ade   male   24yrs   Nigeria   tundeade@gmail.com   nice   too slow service   11/02/24
+615   Chioma Okafor   FEMALE       Nigeria   chiomaokafor@gmail.com   Exellent   amazing experience   09/30/25
+616   Chioma Okafor   F   twenty six   Nig.   chiomaokafor@gmail.com   Excellent   excellent quality   08/03/25
+617   Mikel O.   M       NIGERIA   mikelo.@gmail.com   Excellent   could be better   08/23/25
+618   Chioma Okafor   Fmale   22yrs   NIGERIA   chiomaokafor@gmail.com   G00d   could be better   05/14/24
+619   Tunde Ade   FEMALE   25   NG   tundeade@gmail.com   Excellent   good job   2025/07/31
+620   Mary Ann   Male    30    Nig.   maryann@gmail.com   average   good job   17-03-24
+621   Tunde Ade   F   22yrs   Nigeria   tundeade@gmail.com   Exellent   amazing experience   09-04-25
+622   Mary Ann   Male   twenty six   Nigeria   maryann@gmail.com   Very good!!   too slow service   22-05-24
+623   Mikel O.   FEMALE   31   Nig.   mikelo.@gmail.com   good   i love ur product but delivery delay   2025.04.26
+624   Joy Eze   M       NIGERIA   joyeze@gmail.com   Exellent   too slow service   2024.06.29
+625   Mary Ann   male   31   NG   maryann@gmail.com   Exellent   great   2025.09.17
+626   Tunde Ade   F   22yrs   Naija   tundeade@gmail.com   Very good!!   okay but slow reply   2025/07/25
+627   Blessing O.   M   24yrs   Nigeria   blessingo.@gmail.com   average   could be better   2024/12/10
+628   Mikel O.   Fmale   28years   Naija   mikelo.@gmail.com   ok   nice one   07/15/25
+629   Daniel Obi   M    30    NG   danielobi@gmail.com   Exellent   excellent quality   2024/06/15
+630   Chika John   male   28years   Nigeria   chikajohn@gmail.com   good   could be better   2025.03.30
+631   Tunde Ade   Male       NG   tundeade@gmail.com   Very good!!   good job   22-07-24
+632   David Uche   Fmale       NG   daviduche@gmail.com   G00d   great   02-11-24
+633   Blessing O.   F    30    Naija   blessingo.@gmail.com   G00d   could be better   2024.05.20
+634   Chika John   M    30    Nig.   chikajohn@gmail.com   ok   vry good   2025/01/10
+635   David Uche   Fmale   22yrs   Nigeria   daviduche@gmail.com   Excellent   i love ur product but delivery delay   2024.06.26
+636   Joy Eze   F   28years   NG   joyeze@gmail.com   nice   great   2025/08/01
+637   Chika John   FEMALE   24yrs   Naija   chikajohn@gmail.com   average   i love ur product but delivery delay   2025/09/08
+638   Tunde Ade   F   31   Naija   tundeade@gmail.com   nice   good job   2025.02.19
+639   Tunde Ade   Fmale       Nigeria   tundeade@gmail.com   Excellent   i love ur product but delivery delay   2024.12.20
+640   Daniel Obi   FEMALE   25   Naija   danielobi@gmail.com   Very good!!   excellent quality   03/24/24
+641   Blessing O.   FEMALE   25   Naija   blessingo.@gmail.com   good   amazing experience   2024/06/24
+642   Joy Eze   FEMALE       NG   joyeze@gmail.com   nice   too slow service   2025/08/17
+643   Chioma Okafor   Fmale   25   Nig.   chiomaokafor@gmail.com   nice   excellent quality   2024.04.03
+644   Mikel O.   F       Nig.   mikelo.@gmail.com   nice   too slow service   2025/08/09
+645   David Uche   M   22yrs   NIGERIA   daviduche@gmail.com   nice   good job   2024/11/26
+646   Mikel O.   F    30    Nigeria   mikelo.@gmail.com   Excellent   okay but slow reply   2025.08.06
+647       Male   28years   Nig.   @gmail.com   G00d   i love ur product but delivery delay   2024.12.01
+648   Joy Eze   Fmale   twenty six   Naija   joyeze@gmail.com   Exellent   nice one   24-09-25
+649   Blessing O.   F   31   NIGERIA   blessingo.@gmail.com   average   vry good   03/21/24
+650   Daniel Obi   male   24yrs   Naija   danielobi@gmail.com   Very good!!   great   24-06-24
+651       Fmale   twenty six   NIGERIA   @gmail.com   ok   too slow service   2025.01.01
+652   Mary Ann   F   25   Nigeria   maryann@gmail.com   G00d   vry good   05/10/24
+653   Tunde Ade   Male    30    Naija   tundeade@gmail.com   average   could be better   09/16/25
+654       Fmale   31   NG   @gmail.com   ok   nice one   2025/02/03
+655   Tunde Ade   male       Nigeria   tundeade@gmail.com   Exellent   great   15-04-24
+656   Chika John   Male   twenty six   Nig.   chikajohn@gmail.com   average   excellent quality   2025/03/23
+657   Mikel O.   Male   24yrs   Nig.   mikelo.@gmail.com   Exellent   amazing experience   2025.07.13
+658   David Uche   FEMALE   twenty six   NIGERIA   daviduche@gmail.com   G00d   i love ur product but delivery delay   2024.12.29
+659   Joy Eze   male   31   Nig.   joyeze@gmail.com   Excellent   amazing experience   2024/02/02
+660   Mary Ann   F       NIGERIA   maryann@gmail.com   ok   okay but slow reply   2024/02/16
+661   Mikel O.   Male   28years   Naija   invalid@   average   okay but slow reply   08/07/25
+662   Daniel Obi   FEMALE   25   Nigeria   danielobi@gmail.com   ok   amazing experience   2025.08.12
+663   Tunde Ade   FEMALE       NG   tundeade@gmail.com   Exellent   vry good   01/24/24
+664   Blessing O.   male    30    Nigeria   invalid@   average   great   04/20/25
+665   Mary Ann   FEMALE   25   Nigeria   maryann@gmail.com   ok   okay but slow reply   06-08-24
+666   Amaka Obi   M   28years   Naija   amakaobi@gmail.com   Excellent   great   2024.01.22
+667   Chioma Okafor   Male   22yrs   Nigeria   chiomaokafor@gmail.com   G00d   good job   2025.08.11
+668   Chioma Okafor   FEMALE   31   Nig.   chiomaokafor@gmail.com   nice   could be better   21-04-24
+669   Amaka Obi   male   31   Nigeria   amakaobi@gmail.com   good   too slow service   30-06-25
+670   Tunde Ade   Fmale   25   NG   tundeade@gmail.com   average   vry good   04/04/25
+671   Amaka Obi   M   twenty six   Nigeria   amakaobi@gmail.com   ok   i love ur product but delivery delay   04/12/24
+672   David Uche   FEMALE   24yrs   Nig.   daviduche@gmail.com   G00d   i love ur product but delivery delay   2025/05/23
+673   Amaka Obi   M       Nigeria   invalid@   Excellent   nice one   2025.06.26
+674   Joy Eze   Male    30    Naija   joyeze@gmail.com   nice   nice one   04/26/25
+675   Mikel O.   Fmale   28years   Nigeria   mikelo.@gmail.com   Very good!!   okay but slow reply   2025.03.25
+676   Joy Eze   Male   31   Nig.   joyeze@gmail.com   nice   excellent quality   03/18/24
+677   Chika John   Fmale   25   NG   invalid@   nice   i love ur product but delivery delay   02-11-24
+678   Tunde Ade   FEMALE   24yrs   Naija   tundeade@gmail.com   G00d   too slow service   02/15/25
+679   Mary Ann   M   31   Nigeria   maryann@gmail.com   ok   excellent quality   11/04/24
+680   Joy Eze   Fmale   31   Naija   joyeze@gmail.com   Very good!!   nice one   07/27/25
+681   David Uche   Fmale   25   NIGERIA   daviduche@gmail.com   Very good!!   nice one   2025/03/01
+682   Tunde Ade   F   28years   NG   tundeade@gmail.com   Exellent   i love ur product but delivery delay   01/26/25
+683   Chika John   FEMALE   twenty six   Nig.   invalid@   ok   excellent quality   07/17/24
+684       M       NIGERIA   @gmail.com   average   amazing experience   03/13/25
+685       Fmale    30    Nig.   @gmail.com   Exellent   i love ur product but delivery delay   2025/07/29
+686   Tunde Ade   M   24yrs   Nigeria   tundeade@gmail.com   average   could be better   13-04-24
+687   Joy Eze   Fmale   twenty six   NG   joyeze@gmail.com   G00d   could be better   04/13/25
+688   Tunde Ade   Male   28years   Naija   tundeade@gmail.com   good   good job   20-09-25
+689   Daniel Obi   male       NG   danielobi@gmail.com   ok   nice one   2025.06.29
+690   Tunde Ade   Fmale       NG   invalid@   Exellent   i love ur product but delivery delay   2024/06/07
+691   Mary Ann   male   twenty six   Nig.   maryann@gmail.com   ok   good job   29-10-24
+692   Tunde Ade   F   22yrs   Nig.   tundeade@gmail.com   ok   could be better   07/22/25
+693   Tunde Ade   FEMALE   twenty six   Nig.   tundeade@gmail.com   Exellent   amazing experience   2024.07.04
+694   Daniel Obi   Fmale   twenty six   NIGERIA   danielobi@gmail.com   ok   excellent quality   2024/09/06
+695   David Uche   M   24yrs   Nigeria   daviduche@gmail.com   nice   amazing experience   04/21/25
+696       male    30    Nig.   @gmail.com   Exellent   nice one   05-01-25
+697   Amaka Obi   FEMALE   22yrs   Naija   amakaobi@gmail.com   good   nice one   2024.05.12
+698   Joy Eze   Fmale   24yrs   NG   joyeze@gmail.com   Excellent   amazing experience   02/22/25
+699   Mikel O.   FEMALE       Nigeria   mikelo.@gmail.com   Very good!!   too slow service   04/06/24
+700   Chika John   male   twenty six   NIGERIA   chikajohn@gmail.com   Exellent   i love ur product but delivery delay   2024.08.22
+701   Chioma Okafor   Fmale   24yrs   Nigeria   chiomaokafor@gmail.com   good   good job   10/27/24
+702   Chioma Okafor   FEMALE   22yrs   NG   chiomaokafor@gmail.com   G00d   too slow service   2024/11/28
+703   Daniel Obi   M   twenty six   Naija   danielobi@gmail.com   Excellent   i love ur product but delivery delay   04/28/25
+704   Mikel O.   FEMALE       Nigeria   mikelo.@gmail.com   nice   too slow service   2025.06.17
+705   Chika John   Fmale   31   Naija   chikajohn@gmail.com   average   good job   01/19/25
+706   Mikel O.   male    30    Naija   mikelo.@gmail.com   nice   nice one   2024/10/29
+707   Mikel O.   F   twenty six   NIGERIA   invalid@   Exellent   vry good   17-04-25
+708   David Uche   male   25   NIGERIA   daviduche@gmail.com   ok   good job   14-02-24
+709   Mary Ann   Fmale   22yrs   Nigeria   maryann@gmail.com   G00d   nice one   2025/10/13
+710   David Uche   Male   25   Nig.   daviduche@gmail.com   G00d   amazing experience   2024.05.14
+711   Mikel O.   FEMALE    30    Nig.   mikelo.@gmail.com   ok   too slow service   2024.01.30
+712   Joy Eze   FEMALE   28years   NIGERIA   joyeze@gmail.com   G00d   excellent quality   23-04-25
+713   Mary Ann   Male   28years   Nig.   maryann@gmail.com   Very good!!   too slow service   2024/11/04
+714   Tunde Ade   Fmale       NG   tundeade@gmail.com   nice   good job   2025/01/30
+715   Chika John   M       Nig.   chikajohn@gmail.com   Excellent   i love ur product but delivery delay   04/21/25
+716   Joy Eze   Male    30    Naija   joyeze@gmail.com   good   vry good   2024/05/17
+717   Mikel O.   Fmale   25   Nig.   mikelo.@gmail.com   good   good job   2024.11.13
+718   Joy Eze   Fmale    30    Nig.   invalid@   Exellent   could be better   17-08-24
+719   Chioma Okafor   male    30    Naija   chiomaokafor@gmail.com   ok   i love ur product but delivery delay   08/07/24
+720   Tunde Ade   M    30    Naija   tundeade@gmail.com   average   nice one   02/26/25
+721   Mary Ann   male   22yrs   Naija   maryann@gmail.com   Very good!!   vry good   08/16/24
+722   Chioma Okafor   F   28years   Naija   chiomaokafor@gmail.com   average   excellent quality   12/12/24
+723   Chika John   FEMALE   twenty six   Naija   chikajohn@gmail.com   ok   too slow service   2024/03/31
+724   Tunde Ade   F   28years   Nig.   tundeade@gmail.com   G00d   nice one   2024/10/12
+725   Blessing O.   Male   28years   Nig.   invalid@   Excellent   great   2025.06.12
+726   Chioma Okafor   male   28years   Nigeria   chiomaokafor@gmail.com   Exellent   i love ur product but delivery delay   06/03/25
+727   David Uche   Male       NG   daviduche@gmail.com   average   i love ur product but delivery delay   2025/06/12
+728   Chioma Okafor   M   28years   Nigeria   chiomaokafor@gmail.com   good   i love ur product but delivery delay   11/22/24
+729   Amaka Obi   Male   28years   NIGERIA   amakaobi@gmail.com   Exellent   vry good   09/15/24
+730   Daniel Obi   M       Naija   danielobi@gmail.com   Exellent   nice one   2025/08/28
+731   Daniel Obi   FEMALE   25   Naija   invalid@   Excellent   i love ur product but delivery delay   03/17/25
+732   Tunde Ade   FEMALE   24yrs   NIGERIA   tundeade@gmail.com   Very good!!   amazing experience   03/07/25
+733   David Uche   Fmale   28years   Naija   daviduche@gmail.com   ok   great   18-11-24
+734   Chika John   M   22yrs   Naija   chikajohn@gmail.com   Excellent   excellent quality   10/07/25
+735   Blessing O.   male   25   NIGERIA   blessingo.@gmail.com   ok   vry good   2024.04.18
+736   Tunde Ade   FEMALE   25   Nig.   tundeade@gmail.com   average   good job   2024/11/18
+737       Fmale   31   NG   @gmail.com   G00d   great   2024.09.21
+738   Daniel Obi   FEMALE       NG   danielobi@gmail.com   Very good!!   nice one   2025/03/10
+739   Mary Ann   Fmale    30    Naija   maryann@gmail.com   Very good!!   i love ur product but delivery delay   2024.07.13
+740       FEMALE   twenty six   Naija   @gmail.com   average   good job   02/15/24
+741   Mikel O.   Fmale   28years   Naija   mikelo.@gmail.com   good   nice one   2025/07/15
+742   Chika John   F   24yrs   Nigeria   chikajohn@gmail.com   ok   too slow service   26-01-24
+743   David Uche   Fmale   28years   Nigeria   daviduche@gmail.com   nice   vry good   16-02-24
+744   Mary Ann   male   25   NIGERIA   maryann@gmail.com   G00d   vry good   2025/04/22
+745       FEMALE   22yrs   Naija   @gmail.com   Excellent   okay but slow reply   05/27/25
+746   Amaka Obi   Fmale   twenty six   NIGERIA   amakaobi@gmail.com   Very good!!   excellent quality   2024/11/10
+747       Male   25   Naija   invalid@   good   good job   20-02-24
+748   Mikel O.   M   28years   NIGERIA   mikelo.@gmail.com   Excellent   vry good   2025.02.06
+749   Blessing O.   F   25   Nig.   blessingo.@gmail.com   Very good!!   okay but slow reply   28-06-25
+750   Chioma Okafor   F   22yrs   Nigeria   chiomaokafor@gmail.com   good   good job   2024.12.10
+751   Mikel O.   M   31   Naija   mikelo.@gmail.com   Excellent   good job   2025.01.25
+752   Chioma Okafor   FEMALE   22yrs   Nig.   chiomaokafor@gmail.com   nice   i love ur product but delivery delay   02/28/25
+753   Chika John   Male   twenty six   Nigeria   chikajohn@gmail.com   Very good!!   excellent quality   07/19/25
+754   Mikel O.   male    30    NG   mikelo.@gmail.com   Exellent   vry good   02/16/24
+755   Joy Eze   Fmale   24yrs   Naija   joyeze@gmail.com   nice   great   2025.06.09
+756   Chika John   Fmale   twenty six   Nigeria   chikajohn@gmail.com   G00d   great   04/14/24
+757   Amaka Obi   M   24yrs   NIGERIA   amakaobi@gmail.com   good   amazing experience   27-06-25
+758   Chioma Okafor   F   28years   Nigeria   invalid@   G00d   excellent quality   2024/06/04
+759   Daniel Obi   FEMALE   22yrs   NIGERIA   danielobi@gmail.com   nice   amazing experience   05-12-24
+760   Chika John   F   25   Naija   chikajohn@gmail.com   Very good!!   could be better   2024/01/08
+761   Chioma Okafor   Male   25   Nigeria   chiomaokafor@gmail.com   good   good job   2024/07/17
+762   Daniel Obi   M   twenty six   NIGERIA   danielobi@gmail.com   average   i love ur product but delivery delay   17-01-25
+763   Tunde Ade   male   24yrs   Nig.   tundeade@gmail.com   G00d   too slow service   13-08-24
+764   Mikel O.   M    30    NIGERIA   mikelo.@gmail.com   Very good!!   great   2025/09/25
+765   Amaka Obi   male   31   NG   amakaobi@gmail.com   Exellent   great   12/17/24
+766   Daniel Obi   Male       Naija   danielobi@gmail.com   Exellent   i love ur product but delivery delay   2025.03.19
+767   Amaka Obi   male   31   Naija   invalid@   G00d   i love ur product but delivery delay   07/01/25
+768   Tunde Ade   M   28years   NG   invalid@   nice   good job   2025.08.19
+769   Chioma Okafor   M   31   Nig.   chiomaokafor@gmail.com   ok   too slow service   2025.02.14
+770   Mikel O.   FEMALE       Nig.   mikelo.@gmail.com   Exellent   i love ur product but delivery delay   10/30/24
+771   Blessing O.   FEMALE       Nigeria   blessingo.@gmail.com   G00d   excellent quality   25-10-25
+772   David Uche   FEMALE   22yrs   Naija   daviduche@gmail.com   good   vry good   2024.02.01
+773   David Uche   FEMALE   twenty six   Nig.   daviduche@gmail.com   nice   could be better   03/12/24
+774       Fmale    30    Nigeria   invalid@   good   could be better   04-08-24
+775   Daniel Obi   F   22yrs   Nigeria   danielobi@gmail.com   average   amazing experience   06-06-25
+776   Joy Eze   M    30    NIGERIA   joyeze@gmail.com   G00d   too slow service   03/14/24
+777   Amaka Obi   Male   28years   Naija   amakaobi@gmail.com   Excellent   amazing experience   2024/07/05
+778   Daniel Obi   FEMALE   31   Naija   danielobi@gmail.com   nice   too slow service   07/25/24
+779   Mary Ann   Male   31   Naija   maryann@gmail.com   Exellent   could be better   29-05-24
+780   Blessing O.   Fmale   22yrs   Nigeria   blessingo.@gmail.com   average   could be better   2024/06/09
+781   Mikel O.   M   22yrs   Nigeria   mikelo.@gmail.com   nice   i love ur product but delivery delay   01/21/25
+782   Tunde Ade   M   22yrs   Naija   tundeade@gmail.com   average   great   09/04/24
+783   Mikel O.   Fmale    30    NIGERIA   mikelo.@gmail.com   Excellent   could be better   14-08-24
+784   Tunde Ade   F       NIGERIA   tundeade@gmail.com   Exellent   vry good   2024/10/14
+785   David Uche   FEMALE   25   Nig.   daviduche@gmail.com   nice   vry good   2025.03.26
+786   Mary Ann   FEMALE   28years   Naija   maryann@gmail.com   Very good!!   too slow service   2025.05.08
+787   Mary Ann   male       Naija   maryann@gmail.com   Exellent   too slow service   2024/09/07
+788   Blessing O.   FEMALE   28years   Nigeria   blessingo.@gmail.com   G00d   amazing experience   04-05-24
+789   David Uche   M   28years   Naija   daviduche@gmail.com   Excellent   okay but slow reply   08-06-25
+790   Chika John   FEMALE   twenty six   Naija   chikajohn@gmail.com   Exellent   i love ur product but delivery delay   10/31/25
+791   Mary Ann   M   twenty six   Nig.   maryann@gmail.com   G00d   excellent quality   01/04/25
+792   Daniel Obi   Male       Nigeria   danielobi@gmail.com   nice   too slow service   12-04-25
+793   Amaka Obi   Male   22yrs   NIGERIA   amakaobi@gmail.com   nice   nice one   2024.07.18
+794   Blessing O.   Male       Nig.   blessingo.@gmail.com   Exellent   amazing experience   2025/04/13
+795   Tunde Ade   F   22yrs   NG   invalid@   Exellent   great   02/29/24
+796   Blessing O.   M    30    NG   blessingo.@gmail.com   Exellent   good job   07/04/25
+797       male   31   NG   @gmail.com   G00d   vry good   22-02-25
+798   Mikel O.   M    30    Naija   mikelo.@gmail.com   Excellent   okay but slow reply   2024.09.18
+799   Mary Ann   M    30    NIGERIA   maryann@gmail.com   Excellent   good job   2024.09.24
+800   Blessing O.   male    30    NIGERIA   blessingo.@gmail.com   ok   excellent quality   06/27/24
+801   Tunde Ade   M   22yrs   NIGERIA   tundeade@gmail.com   Exellent   amazing experience   12/18/24
+802       Male   31   NG   invalid@   Excellent   i love ur product but delivery delay   01-04-24
+803   Daniel Obi   Male   31   Nig.   danielobi@gmail.com   good   excellent quality   2025/08/31
+804   Amaka Obi   M   28years   Nig.   amakaobi@gmail.com   average   i love ur product but delivery delay   31-01-25
+805   Blessing O.   Male   twenty six   NG   blessingo.@gmail.com   nice   i love ur product but delivery delay   28-06-25
+806   Joy Eze   male   twenty six   Nigeria   joyeze@gmail.com   average   great   10/11/25
+807   Tunde Ade   Male   24yrs   Nig.   tundeade@gmail.com   G00d   too slow service   2024.12.10
+808   Amaka Obi   F   28years   Naija   amakaobi@gmail.com   nice   could be better   2024.07.13
+809   Mary Ann   M   31   NIGERIA   maryann@gmail.com   average   great   18-09-25
+810   Blessing O.   male   24yrs   Nigeria   blessingo.@gmail.com   nice   excellent quality   16-10-25
+811   Blessing O.   Fmale   twenty six   Naija   blessingo.@gmail.com   Excellent   amazing experience   2024/11/25
+812   Amaka Obi   Male   twenty six   Naija   amakaobi@gmail.com   G00d   vry good   08/26/25
+813   Joy Eze   F    30    Naija   joyeze@gmail.com   Very good!!   good job   2024/02/12
+814   Joy Eze   Fmale   22yrs   Nig.   joyeze@gmail.com   good   amazing experience   2024.08.08
+815   Mikel O.   Male   24yrs   Nigeria   mikelo.@gmail.com   good   nice one   25-10-24
+816   Tunde Ade   Male       Nig.   tundeade@gmail.com   good   vry good   2024/12/31
+817   Mary Ann   FEMALE   24yrs   Nig.   maryann@gmail.com   ok   vry good   2024.10.09
+818   Joy Eze   Fmale   24yrs   NIGERIA   joyeze@gmail.com   ok   i love ur product but delivery delay   04/16/25
+819   Daniel Obi   FEMALE   24yrs   Nigeria   danielobi@gmail.com   Very good!!   okay but slow reply   2025/06/10
+820   Amaka Obi   Fmale       NIGERIA   amakaobi@gmail.com   average   i love ur product but delivery delay   2024/02/14
+821   David Uche   Fmale       Nigeria   daviduche@gmail.com   good   too slow service   2024/07/22
+822   Chika John   Male   twenty six   Nig.   chikajohn@gmail.com   Very good!!   great   2024/05/06
+823   Daniel Obi   F   25   Naija   danielobi@gmail.com   average   could be better   2024.07.14
+824   Daniel Obi   FEMALE   25   NIGERIA   danielobi@gmail.com   Excellent   nice one   2024/04/27
+825   Mary Ann   Fmale   31   Nigeria   invalid@   Excellent   too slow service   2025/08/27
+826   Chika John   F   22yrs   NG   chikajohn@gmail.com   Exellent   i love ur product but delivery delay   2024/04/04
+827   Amaka Obi   FEMALE   22yrs   NIGERIA   amakaobi@gmail.com   Very good!!   nice one   06/25/25
+828   Daniel Obi   Fmale   22yrs   NG   danielobi@gmail.com   Excellent   good job   11/20/24
+829   Amaka Obi   F   28years   Nig.   amakaobi@gmail.com   good   excellent quality   2025/07/26
+830   Chika John   FEMALE   22yrs   Naija   chikajohn@gmail.com   Excellent   excellent quality   01/03/24
+831   Joy Eze   F       Nigeria   joyeze@gmail.com   G00d   i love ur product but delivery delay   2024/07/18
+832   Daniel Obi   M   22yrs   NIGERIA   invalid@   G00d   nice one   09-09-24
+833   Daniel Obi   M   22yrs   Naija   danielobi@gmail.com   ok   vry good   06/18/25
+834   Mikel O.   F   22yrs   Nigeria   mikelo.@gmail.com   nice   good job   2024.11.08
+835   Mikel O.   M   twenty six   NIGERIA   mikelo.@gmail.com   G00d   too slow service   2025/06/13
+836   Mikel O.   male   24yrs   Nig.   mikelo.@gmail.com   Exellent   vry good   2024.08.10
+837   Amaka Obi   Fmale    30    NG   invalid@   average   too slow service   2025.02.11
+838   Daniel Obi   Fmale   24yrs   Nigeria   danielobi@gmail.com   ok   nice one   08-08-24
+839   Joy Eze   Male       Nigeria   joyeze@gmail.com   good   too slow service   2024/07/19
+840   Mary Ann   male   twenty six   NIGERIA   maryann@gmail.com   Excellent   vry good   14-12-24
+841   Blessing O.   male    30    Naija   blessingo.@gmail.com   ok   could be better   03-03-24
+842   Mikel O.   Male   24yrs   Naija   mikelo.@gmail.com   Very good!!   nice one   10/27/25
+843   David Uche   F   22yrs   Nigeria   daviduche@gmail.com   G00d   okay but slow reply   2025/04/02
+844   Chika John   F   22yrs   NG   chikajohn@gmail.com   good   too slow service   2025/06/26
+845   Amaka Obi   F   28years   Naija   amakaobi@gmail.com   Very good!!   good job   18-10-24
+846   Blessing O.   male   25   Nigeria   blessingo.@gmail.com   Excellent   good job   2024/02/20
+847   Joy Eze   Fmale       NIGERIA   joyeze@gmail.com   Exellent   could be better   2025/01/21
+848   Daniel Obi   Male       Naija   danielobi@gmail.com   G00d   amazing experience   2025.07.06
+849   Mikel O.   male   31   Naija   invalid@   good   too slow service   2025.01.16
+850   Amaka Obi   Fmale   twenty six   Nig.   amakaobi@gmail.com   good   nice one   2024/03/20
+851   Chika John   M   28years   Naija   chikajohn@gmail.com   Exellent   great   06/02/25
+852   Mary Ann   F       NG   maryann@gmail.com   nice   nice one   09/24/25
+853   Mary Ann   Male   31   Naija   maryann@gmail.com   ok   too slow service   09/21/25
+854   Tunde Ade   Fmale   22yrs   NIGERIA   tundeade@gmail.com   G00d   too slow service   2025/10/10
+855   Chika John   Male   28years   NG   chikajohn@gmail.com   G00d   vry good   2025.09.14
+856   Mikel O.   M   25   Nig.   mikelo.@gmail.com   good   okay but slow reply   02/24/25
+857   Daniel Obi   FEMALE   31   NG   danielobi@gmail.com   Very good!!   i love ur product but delivery delay   2024.12.27
+858       F   22yrs   Nigeria   invalid@   Exellent   amazing experience   31-03-24
+859   Chika John   FEMALE   twenty six   Naija   chikajohn@gmail.com   Very good!!   great   2025/01/25
+860   Daniel Obi   Male   31   Nig.   danielobi@gmail.com   G00d   good job   28-12-24
+861   David Uche   Male       Naija   daviduche@gmail.com   Very good!!   okay but slow reply   2025.01.27
+862   Mikel O.   male   22yrs   Naija   mikelo.@gmail.com   nice   amazing experience   13-09-24
+863   Amaka Obi   F   28years   NIGERIA   amakaobi@gmail.com   G00d   excellent quality   11/10/24
+864   Daniel Obi   FEMALE   25   Naija   danielobi@gmail.com   average   excellent quality   04/02/24
+865   Amaka Obi   F    30    NIGERIA   amakaobi@gmail.com   good   vry good   11/09/24
+866   Chioma Okafor   Fmale   25   Nigeria   chiomaokafor@gmail.com   Exellent   vry good   27-01-24
+867   Mary Ann   Fmale   31   Nigeria   maryann@gmail.com   G00d   great   2024.02.10
+868   Chika John   Fmale   25   Nig.   chikajohn@gmail.com   Very good!!   could be better   2025/07/15
+869   Daniel Obi   Fmale    30    Naija   danielobi@gmail.com   Excellent   great   04/14/24
+870   Amaka Obi   male   24yrs   Naija   invalid@   average   too slow service   11-11-24
+871   David Uche   male   25   NG   daviduche@gmail.com   good   good job   07/26/24
+872   Mikel O.   Male   24yrs   NG   mikelo.@gmail.com   ok   nice one   01/10/25
+873   Joy Eze   FEMALE       Naija   joyeze@gmail.com   Very good!!   okay but slow reply   2025.09.16
+874   Blessing O.   Male   31   NG   blessingo.@gmail.com   average   excellent quality   23-08-24
+875   Chika John   male   25   Naija   chikajohn@gmail.com   nice   okay but slow reply   2024.01.28
+876   Blessing O.   Male    30    Nigeria   invalid@   good   amazing experience   27-02-24
+877   David Uche   M   24yrs   Nig.   daviduche@gmail.com   G00d   great   2024.07.17
+878   Blessing O.   FEMALE   24yrs   NG   blessingo.@gmail.com   Exellent   excellent quality   2025.07.22
+879   Amaka Obi   F    30    Nigeria   amakaobi@gmail.com   Exellent   good job   03-08-25
+880   Amaka Obi   M   25   NG   invalid@   Exellent   nice one   2024.05.17
+881   Tunde Ade   male   twenty six   Nig.   tundeade@gmail.com   good   great   2025.03.02
+882   Chioma Okafor   M   22yrs   NIGERIA   invalid@   G00d   okay but slow reply   13-10-24
+883   Tunde Ade   FEMALE   22yrs   Nigeria   invalid@   nice   could be better   2024.11.24
+884   Mikel O.   Male   twenty six   Nig.   mikelo.@gmail.com   Very good!!   excellent quality   2024/09/04
+885   Joy Eze   F   31   Nigeria   joyeze@gmail.com   nice   nice one   2025/10/24
+886   Daniel Obi   F    30    Nigeria   invalid@   Excellent   i love ur product but delivery delay   01-09-25
+887   Mikel O.   F   28years   NG   mikelo.@gmail.com   ok   too slow service   07/07/24
+888   Tunde Ade   Fmale   22yrs   Nigeria   tundeade@gmail.com   Very good!!   could be better   2025/06/26
+889   Chioma Okafor   M       NIGERIA   chiomaokafor@gmail.com   Exellent   too slow service   2025/07/30
+890   Amaka Obi   F   24yrs   NIGERIA   amakaobi@gmail.com   ok   amazing experience   2025/03/06
+891   Mary Ann   F   28years   NIGERIA   maryann@gmail.com   Exellent   okay but slow reply   15-01-24
+892   Tunde Ade   F   24yrs   Nig.   tundeade@gmail.com   G00d   excellent quality   25-10-24
+893       F   28years   NG   invalid@   Exellent   could be better   2025/05/26
+894   Blessing O.   M    30    NIGERIA   blessingo.@gmail.com   Exellent   i love ur product but delivery delay   28-03-25
+895   Daniel Obi   Fmale       Nig.   danielobi@gmail.com   good   nice one   24-09-25
+896   Chika John   Male   31   Nigeria   invalid@   Excellent   amazing experience   07/30/24
+897   Amaka Obi   F   25   NG   invalid@   good   great   2025/03/21
+898   Chika John   FEMALE   25   NG   chikajohn@gmail.com   Very good!!   okay but slow reply   13-01-25
+899   Mikel O.   Fmale   22yrs   Nigeria   mikelo.@gmail.com   Very good!!   could be better   2025.03.06
+900   David Uche   Fmale   24yrs   NG   daviduche@gmail.com   average   could be better   07-06-25
+901   Blessing O.   FEMALE   24yrs   Nigeria   blessingo.@gmail.com   ok   i love ur product but delivery delay   06/14/24
+902   Tunde Ade   male   22yrs   Naija   tundeade@gmail.com   nice   too slow service   2024.02.07
+903   Chioma Okafor   F   31   Nig.   chiomaokafor@gmail.com   Exellent   vry good   2024/05/11
+904   Joy Eze   M    30    NG   joyeze@gmail.com   Exellent   i love ur product but delivery delay   2025.04.02
+905   Blessing O.   Male   22yrs   Nigeria   invalid@   Very good!!   too slow service   23-02-24
+906   Daniel Obi   F       Naija   danielobi@gmail.com   ok   okay but slow reply   2024.03.12
+907   David Uche   FEMALE   24yrs   NG   daviduche@gmail.com   G00d   great   30-04-25
+908   Chioma Okafor   FEMALE   twenty six   Naija   chiomaokafor@gmail.com   Very good!!   vry good   2025/05/25
+909   Mary Ann   M   twenty six   NG   maryann@gmail.com   Excellent   nice one   08-08-25
+910   Daniel Obi   Male   28years   NIGERIA   danielobi@gmail.com   average   too slow service   09/08/24
+911   Daniel Obi   FEMALE       Nig.   danielobi@gmail.com   Exellent   could be better   2025.02.20
+912   Mikel O.   male   24yrs   NIGERIA   mikelo.@gmail.com   G00d   vry good   2024.10.13
+913   Mikel O.   FEMALE    30    Nigeria   mikelo.@gmail.com   G00d   okay but slow reply   11-05-24
+914   Blessing O.   FEMALE    30    NIGERIA   blessingo.@gmail.com   nice   excellent quality   01/11/25
+915   Mary Ann   F       Naija   invalid@   ok   i love ur product but delivery delay   13-07-24
+916   Daniel Obi   Fmale   28years   NIGERIA   danielobi@gmail.com   average   amazing experience   08-09-24
+917   Mary Ann   male   24yrs   Naija   maryann@gmail.com   Excellent   okay but slow reply   2025.08.09
+918   Chika John   Male   24yrs   Nig.   chikajohn@gmail.com   Exellent   good job   23-05-24
+919   Chioma Okafor   male   22yrs   Nig.   chiomaokafor@gmail.com   nice   vry good   2025.07.09
+920   Mikel O.   Fmale   25   NIGERIA   mikelo.@gmail.com   Excellent   great   2025.05.30
+921   Chika John   M   31   Naija   invalid@   Excellent   nice one   07/19/24
+922   Tunde Ade   Fmale   31   Naija   invalid@   ok   i love ur product but delivery delay   06/19/25
+923   Amaka Obi   F   25   Nig.   amakaobi@gmail.com   G00d   amazing experience   2024/06/07
+924   Chioma Okafor   M    30    NIGERIA   chiomaokafor@gmail.com   average   nice one   05-09-25
+925   Tunde Ade   male   25   NG   tundeade@gmail.com   Very good!!   i love ur product but delivery delay   2024.04.13
+926       F   25   Naija   @gmail.com   good   good job   22-03-25
+927   Joy Eze   F   24yrs   NIGERIA   joyeze@gmail.com   Very good!!   excellent quality   12/31/24
+928   Joy Eze   FEMALE   twenty six   Nigeria   joyeze@gmail.com   Excellent   great   05/12/24
+929   Amaka Obi   Fmale   24yrs   NG   amakaobi@gmail.com   Exellent   excellent quality   2024/04/06
+930   Chioma Okafor   FEMALE   22yrs   Nig.   chiomaokafor@gmail.com   nice   good job   2024/01/03
+931   Amaka Obi   FEMALE       Nig.   amakaobi@gmail.com   nice   vry good   02/22/25
+932   Daniel Obi   F   24yrs   Naija   danielobi@gmail.com   G00d   nice one   13-07-25
+933   Mary Ann   FEMALE   31   Naija   maryann@gmail.com   Very good!!   nice one   2025/09/20
+934   Mary Ann   F       NIGERIA   maryann@gmail.com   nice   could be better   07/22/25
+935   Daniel Obi   Fmale   22yrs   NG   invalid@   Excellent   i love ur product but delivery delay   06/04/24
+936   Joy Eze   M       NIGERIA   joyeze@gmail.com   nice   great   31-05-25
+937   Blessing O.   F   22yrs   NIGERIA   blessingo.@gmail.com   G00d   okay but slow reply   2024/05/23
+938   Chika John   male       Nigeria   chikajohn@gmail.com   Very good!!   excellent quality   2025.08.08
+939   Blessing O.   Fmale   twenty six   Nig.   blessingo.@gmail.com   ok   could be better   04-10-24
+940   Mikel O.   FEMALE       Naija   mikelo.@gmail.com   Very good!!   nice one   18-09-24
+941   Blessing O.   M   twenty six   Nigeria   blessingo.@gmail.com   good   vry good   2024.11.10
+942   Chioma Okafor   Fmale       Nigeria   chiomaokafor@gmail.com   Excellent   could be better   2025.04.13
+943   Amaka Obi   M   28years   NIGERIA   amakaobi@gmail.com   good   too slow service   2025.02.26
+944   Mikel O.   Fmale    30    NIGERIA   mikelo.@gmail.com   Excellent   i love ur product but delivery delay   2024/05/02
+945   Tunde Ade   FEMALE    30    Naija   tundeade@gmail.com   good   vry good   06/29/25
+946   Joy Eze   Fmale   twenty six   Nig.   joyeze@gmail.com   G00d   good job   03/28/25
+947   Tunde Ade   male       NIGERIA   tundeade@gmail.com   Exellent   could be better   01/07/24
+948   Mikel O.   Fmale   28years   NIGERIA   mikelo.@gmail.com   good   excellent quality   2025.09.27
+949   Chioma Okafor   M   22yrs   NG   chiomaokafor@gmail.com   Very good!!   vry good   2025.06.11
+950   Chika John   M    30    NIGERIA   invalid@   Very good!!   excellent quality   04/12/25
+951   Chika John   FEMALE   31   NIGERIA   chikajohn@gmail.com   ok   excellent quality   2024.09.13
+952   Mikel O.   male   24yrs   NIGERIA   mikelo.@gmail.com   nice   could be better   09/20/24
+953   Tunde Ade   male   25   NG   tundeade@gmail.com   ok   amazing experience   09-01-25
+954   Mary Ann   F   twenty six   Nigeria   maryann@gmail.com   Exellent   too slow service   31-08-25
+955   David Uche   M   31   Nig.   daviduche@gmail.com   ok   amazing experience   2024.07.24
+956   Amaka Obi   M   twenty six   NIGERIA   amakaobi@gmail.com   Excellent   nice one   21-05-25
+957   Joy Eze   F   28years   Nigeria   joyeze@gmail.com   average   amazing experience   02/23/24
+958   Amaka Obi   male    30    Nigeria   amakaobi@gmail.com   ok   amazing experience   06-01-24
+959   Chioma Okafor   Fmale   22yrs   NG   chiomaokafor@gmail.com   average   great   10/19/25
+960   Mikel O.   Male   25   NIGERIA   mikelo.@gmail.com   ok   good job   2024.06.11
+961   Mikel O.   M    30    Nig.   mikelo.@gmail.com   good   vry good   2024/12/28
+962   Blessing O.   male       Naija   invalid@   average   vry good   27-04-24
+963   Tunde Ade   Male   25   Nigeria   tundeade@gmail.com   nice   excellent quality   2024/10/30
+964   Mikel O.   Male   31   Nig.   invalid@   average   vry good   08/25/25
+965   Chioma Okafor   Male       Nig.   chiomaokafor@gmail.com   good   i love ur product but delivery delay   2025/01/15
+966   Mary Ann   FEMALE   22yrs   Nig.   maryann@gmail.com   average   could be better   03/06/25
+967   Tunde Ade   M   25   NG   tundeade@gmail.com   nice   amazing experience   15-05-24
+968   Joy Eze   Male   28years   Nig.   joyeze@gmail.com   good   excellent quality   2025/07/03
+969       Fmale       Nigeria   @gmail.com   Exellent   good job   01/31/25
+970   Chika John   FEMALE   31   Nigeria   chikajohn@gmail.com   average   could be better   05/07/24
+971   Tunde Ade   Male   25   Nigeria   tundeade@gmail.com   nice   amazing experience   29-06-24
+972   Daniel Obi   F   22yrs   NG   danielobi@gmail.com   average   vry good   05/09/25
+973   Mikel O.   M   28years   NG   mikelo.@gmail.com   G00d   vry good   2025/05/11
+974   Tunde Ade   M   24yrs   Nig.   invalid@   good   nice one   2024.11.01
+975   Daniel Obi   Male   twenty six   Nigeria   danielobi@gmail.com   G00d   great   30-03-24
+976   Chika John   Male       Naija   chikajohn@gmail.com   Excellent   great   2024.10.26
+977   Chika John   M   24yrs   Nig.   chikajohn@gmail.com   average   good job   2024.10.29
+978   Mikel O.   F    30    NIGERIA   mikelo.@gmail.com   Excellent   i love ur product but delivery delay   2025/05/28
+979   David Uche   FEMALE   28years   Naija   daviduche@gmail.com   average   okay but slow reply   2025.06.15
+980   Amaka Obi   male       Nig.   amakaobi@gmail.com   nice   vry good   12/03/24
+981   Blessing O.   M       Nigeria   blessingo.@gmail.com   good   excellent quality   26-07-25
+982       Male   31   NIGERIA   @gmail.com   nice   good job   28-03-25
+983   David Uche   Fmale       Nigeria   daviduche@gmail.com   nice   excellent quality   18-02-24
+984   Daniel Obi   M   25   Nig.   danielobi@gmail.com   Very good!!   great   04/03/25
+985   Mikel O.   male   25   NIGERIA   mikelo.@gmail.com   good   amazing experience   2025/05/22
+986   Mary Ann   Fmale   25   NG   maryann@gmail.com   Very good!!   nice one   09/02/25
+987   Blessing O.   Fmale   24yrs   NIGERIA   invalid@   Very good!!   amazing experience   15-02-24
+988   Chika John   F       NIGERIA   chikajohn@gmail.com   average   could be better   20-05-25
+989   David Uche   M   22yrs   Nig.   invalid@   ok   nice one   05/09/25
+990   Mary Ann   Fmale   twenty six   NG   maryann@gmail.com   average   too slow service   2025/06/05
+991       Male    30    NG   @gmail.com   Very good!!   nice one   2025/01/02
+992   Mary Ann   Fmale       NIGERIA   maryann@gmail.com   good   good job   2025/09/30
+993   Mikel O.   M   31   NIGERIA   mikelo.@gmail.com   good   great   2025/09/05
+994   Tunde Ade   male       Naija   tundeade@gmail.com   average   amazing experience   2024/04/17
+995   Mikel O.   FEMALE   22yrs   Nigeria   mikelo.@gmail.com   Excellent   nice one   08-12-24
+996       male   31   Nig.   @gmail.com   good   i love ur product but delivery delay   06/29/25
+997   Daniel Obi   Male    30    Naija   danielobi@gmail.com   ok   could be better   15-04-24
+998   Daniel Obi   Male   25   Nig.   danielobi@gmail.com   Exellent   okay but slow reply   2024.02.21
+999   Blessing O.   Fmale   22yrs   Nig.   blessingo.@gmail.com   average   great   2024/05/21
+1000   David Uche   male   22yrs   NIGERIA   daviduche@gmail.com   Very good!!   could be better   05-10-25
